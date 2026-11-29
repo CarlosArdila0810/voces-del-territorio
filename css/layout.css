@@ -1,0 +1,392 @@
+/* ==========================================================================
+   VOCES DEL TERRITORIO | GÉNEROS PERIODÍSTICOS UNAD
+   layout.css — Encabezado editorial, navegación responsive, migas de pan, pie de página
+   ========================================================================== */
+
+/* Barra de progreso de lectura (páginas de publicación) */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: transparent;
+  z-index: 1200;
+  pointer-events: none;
+}
+
+.reading-progress__bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--color-forest), var(--color-terracotta));
+  transition: width 90ms linear;
+}
+
+/* Franja institucional superior */
+.masthead-topbar {
+  background-color: var(--color-forest-deep);
+  color: rgba(250, 247, 242, 0.86);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(197, 150, 86, 0.35);
+}
+
+.masthead-topbar__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem 1rem;
+  padding-block: 0.48rem;
+}
+
+.masthead-topbar__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.masthead-topbar__dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--color-ochre);
+}
+
+/* Encabezado principal */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(250, 247, 242, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-sand);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: 0.9rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--color-ink);
+}
+
+.brand:hover {
+  color: var(--color-forest);
+}
+
+.brand__monogram {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background-color: var(--color-forest);
+  color: var(--color-ivory);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+  border: 1px solid var(--color-ochre);
+}
+
+.brand__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand__title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--color-forest-deep);
+  letter-spacing: -0.01em;
+}
+
+.brand__subtitle {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+  margin-top: 0.18rem;
+}
+
+/* Navegación escritorio */
+.site-nav {
+  display: none;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.site-nav__link {
+  padding: 0.45rem 0.75rem;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-ink-secondary);
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+}
+
+.site-nav__link:hover,
+.site-nav__link[aria-current="page"] {
+  color: var(--color-forest);
+  background-color: var(--color-forest-soft);
+}
+
+/* Botón menú móvil */
+.nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.75rem;
+  background-color: var(--color-cream);
+  border: 1px solid var(--color-sand-strong);
+  border-radius: var(--radius-sm);
+  color: var(--color-forest-deep);
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.nav-toggle:hover {
+  background-color: var(--color-sand);
+}
+
+/* Panel móvil */
+.mobile-nav {
+  display: none;
+  border-top: 1px solid var(--color-sand);
+  background-color: var(--color-ivory);
+  padding: var(--space-4);
+}
+
+.mobile-nav.is-open {
+  display: block;
+}
+
+.mobile-nav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.mobile-nav__link {
+  display: block;
+  padding: 0.7rem 0.85rem;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+  border-radius: var(--radius-sm);
+  background-color: transparent;
+}
+
+.mobile-nav__link:hover,
+.mobile-nav__link[aria-current="page"] {
+  background-color: var(--color-forest-soft);
+  color: var(--color-forest);
+}
+
+@media (min-width: 920px) {
+  .site-nav {
+    display: flex;
+  }
+  .nav-toggle,
+  .mobile-nav {
+    display: none !important;
+  }
+}
+
+/* Migas de pan */
+.breadcrumbs {
+  border-bottom: 1px solid var(--color-sand);
+  background-color: var(--color-cream);
+  padding-block: 0.65rem;
+  font-size: var(--text-xs);
+}
+
+.breadcrumbs__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--color-ink-muted);
+}
+
+.breadcrumbs__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.breadcrumbs__item + .breadcrumbs__item::before {
+  content: '/';
+  color: var(--color-sand-strong);
+}
+
+.breadcrumbs__link {
+  color: var(--color-forest);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.breadcrumbs__link:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbs__current {
+  color: var(--color-ink-secondary);
+  font-weight: 500;
+}
+
+/* Secciones estándar */
+.section {
+  padding-block: var(--space-7);
+}
+
+.section--alt {
+  background-color: var(--color-cream);
+  border-top: 1px solid var(--color-sand);
+  border-bottom: 1px solid var(--color-sand);
+}
+
+.section--compact {
+  padding-block: var(--space-6);
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-sand);
+}
+
+@media (min-width: 768px) {
+  .section-header--split {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.section-header__desc {
+  color: var(--color-ink-secondary);
+  max-width: 62ch;
+  margin: 0;
+}
+
+/* Pie de página institucional */
+.site-footer {
+  margin-top: auto;
+  background-color: var(--color-forest-deep);
+  color: rgba(250, 247, 242, 0.85);
+  border-top: 4px solid var(--color-ochre);
+  padding-top: var(--space-7);
+  padding-bottom: var(--space-6);
+}
+
+.footer-grid {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1fr;
+  }
+}
+
+.footer-title {
+  font-family: var(--font-display);
+  color: var(--color-ivory);
+  font-size: 1.25rem;
+  margin-bottom: var(--space-3);
+}
+
+.footer-heading {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-ochre);
+  margin-bottom: var(--space-3);
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+  font-size: var(--text-sm);
+}
+
+.footer-links a {
+  color: rgba(250, 247, 242, 0.82);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: var(--color-ivory);
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  margin-top: var(--space-6);
+  padding-top: var(--space-4);
+  border-top: 1px solid rgba(250, 247, 242, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: var(--text-xs);
+  color: rgba(250, 247, 242, 0.68);
+}
+
+@media (min-width: 768px) {
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* Optimización sutil cuando se visualiza incrustado en iframe (ej. Google Sites) */
+body.is-embedded .masthead-topbar {
+  font-size: 0.68rem;
+}
+
+body.is-embedded .site-header {
+  position: static;
+}
+
+body.is-embedded .section {
+  padding-block: var(--space-6);
+}

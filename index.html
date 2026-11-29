@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VOCES DEL TERRITORIO | GÉNEROS PERIODÍSTICOS UNAD</title>
+  <meta name="description" content="Portal universitario de periodismo digital del curso Géneros Periodísticos (UNAD). Investigaciones, noticias, reportajes, crónicas y editoriales desde el territorio.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body data-base-path="." data-nav-active="inicio">
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <div id="site-header-mount"></div>
+
+  <main id="contenido-principal">
+    <!-- PORTADA / PRESENTACIÓN DEL PROYECTO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div>
+          <span class="kicker">Edición académica digital · UNAD · ECSAH</span>
+          <h1 id="hero-title" class="hero__title">Voces del Territorio</h1>
+          <p class="hero__lead">
+            Portal de <strong>Géneros Periodísticos</strong> de la Universidad Nacional Abierta y a Distancia (UNAD). Un espacio editorial que reúne ejercicios de investigación, reportería local, análisis mediático y narrativas multimedia construidas con rigor ético desde las comunidades.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#directorio-integrantes">Explorar integrantes</a>
+            <a class="btn btn--outline" href="#archivo-publicaciones">Buscar publicaciones</a>
+          </div>
+          <div class="hero__meta-strip" aria-label="Resumen editorial del portal">
+            <div>
+              <span class="hero__stat-value">5</span>
+              <span class="hero__stat-label">Fases y géneros</span>
+            </div>
+            <div>
+              <span class="hero__stat-value">4</span>
+              <span class="hero__stat-label">Piezas publicadas</span>
+            </div>
+            <div>
+              <span class="hero__stat-value">Huila</span>
+              <span class="hero__stat-label">Foco territorial</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero__figure">
+          <img
+            class="hero__img"
+            src="assets/img/hero-territorio.jpg"
+            alt="Montañas cafeteras andinas del sur del Huila al amanecer entre neblina y cafetales"
+            width="1280"
+            height="720"
+            fetchpriority="high"
+          >
+          <figcaption class="hero__caption">
+            Periodismo universitario con raíz en el territorio: Pitalito, Bruselas y las veredas cafeteras del sur del Huila.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- DIRECTORIO DE INTEGRANTES -->
+    <section id="directorio-integrantes" class="section" aria-labelledby="directorio-title">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="kicker">Directorio de autores</span>
+            <h2 id="directorio-title">Integrantes del grupo editorial</h2>
+          </div>
+          <p class="section-header__desc">
+            El portal está organizado por autores. Seleccione un integrante para ingresar a su perfil individual y recorrer sus publicaciones ordenadas por fase académica.
+          </p>
+        </div>
+
+        <div id="authors-directory-mount" class="authors-grid"></div>
+        <noscript>
+          <p>Active JavaScript para visualizar el directorio interactivo o visite directamente el <a href="autores/yorly-calderon.html">perfil de Yorly Darley Calderón Torres</a>.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- PUBLICACIONES DESTACADAS -->
+    <section class="section section--alt" aria-labelledby="destacadas-title">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="kicker">Selección editorial</span>
+            <h2 id="destacadas-title">Publicaciones destacadas</h2>
+          </div>
+          <p class="section-header__desc">
+            Trabajos periodísticos completos que articulan texto digital, contraste documental, visualización de datos, video documental y audio reportaje.
+          </p>
+        </div>
+
+        <div id="featured-publications-mount" class="publications-grid"></div>
+      </div>
+    </section>
+
+    <!-- BUSCADOR Y FILTROS POR GÉNERO PERIODÍSTICO -->
+    <section id="archivo-publicaciones" class="section" aria-labelledby="archivo-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">Interactividad y consulta</span>
+          <h2 id="archivo-title">Archivo de publicaciones por género periodístico</h2>
+          <p class="section-header__desc">
+            Filtre las piezas por fase o género periodístico y realice búsquedas por tema, territorio, autor o palabra clave.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="search" aria-label="Buscador y filtros de publicaciones">
+          <div class="search-field">
+            <label for="publication-search-input" class="sr-only">Buscar publicaciones por título, tema, territorio o autor</label>
+            <svg class="search-field__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              id="publication-search-input"
+              class="search-field__input"
+              type="search"
+              placeholder="Buscar por tema, municipio, género o autor (ej. Bruselas, café, ética, Pitalito)..."
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="filter-chips" id="genre-filters-mount" role="group" aria-label="Filtrar por género periodístico"></div>
+          <p id="archive-results-summary" class="results-summary" aria-live="polite"></p>
+        </div>
+
+        <div id="archive-publications-mount" class="publications-grid publications-grid--three"></div>
+      </div>
+    </section>
+
+    <!-- PROPÓSITO ACADÉMICO Y PILARES DEL PERIODISMO DIGITAL -->
+    <section id="proposito-academico" class="section section--alt" aria-labelledby="proposito-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="kicker">Marco formativo · Fase 5 Opinión</span>
+          <h2 id="proposito-title">Propósito académico y periodismo digital</h2>
+          <p class="section-header__desc">
+            Desarrollado para el curso <strong>Géneros Periodísticos (Código 401110)</strong> del programa de Comunicación Social de la UNAD, este portal adapta al entorno web los productos elaborados durante el periodo académico aplicando los tres pilares del periodismo digital.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <p class="pillar-card__num">01 · Hipertextualidad</p>
+            <h3 class="pillar-card__title">Navegación en red y fuentes</h3>
+            <p class="pillar-card__text">
+              Cada publicación enlaza de forma directa con las demás fases del autor, referencias académicas verificables, medios consultados y producciones originales en plataformas externas.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <p class="pillar-card__num">02 · Multimedialidad</p>
+            <h3 class="pillar-card__title">Texto, imagen, video y audio</h3>
+            <p class="pillar-card__text">
+              Integra redacción adaptada a lectura digital con videos de YouTube, audio reportaje en Spotify, gráficos interactivos de encuestas y análisis cuantitativo de medios.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <p class="pillar-card__num">03 · Interactividad</p>
+            <h3 class="pillar-card__title">Exploración activa del lector</h3>
+            <p class="pillar-card__text">
+              Ofrece búsqueda instantánea, filtros por género periodístico, secciones técnicas desplegables, explorador de resultados de encuestas y navegación adaptable a cualquier pantalla.
+            </p>
+          </article>
+        </div>
+
+        <div style="margin-top: var(--space-6);">
+          <div class="participation-box">
+            <span class="kicker">Participación lectora · Módulo preparado</span>
+            <h3 style="margin:0;color:var(--color-forest-deep);">Espacio habilitado para futura integración de participación ciudadana</h3>
+            <p style="font-size:var(--text-sm);color:var(--color-ink-secondary);margin:0;">
+              En coherencia con las buenas prácticas editoriales y tecnológicas, este portal estático no incluye comentarios simulados ni formularios que no almacenen datos realmente. Cuando el grupo colaborativo defina un canal institucional real (por ejemplo, un formulario de Google Forms institucional o correo académico de redacción), podrá enlazarse directamente en este módulo sin modificar la arquitectura del sitio.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data/portal-data.js"></script>
+  <script src="js/utils/helpers.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>

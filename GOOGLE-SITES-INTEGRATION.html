@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Integración en Google Sites | VOCES DEL TERRITORIO · UNAD</title>
+  <meta name="description" content="Ejemplo de código iframe e instrucciones para incorporar el portal Voces del Territorio (publicado en GitHub Pages) dentro de Google Sites.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <style>
+    .code-box {
+      background-color: #16231C;
+      color: #F4EFE6;
+      border-radius: var(--radius-md);
+      padding: var(--space-5);
+      overflow-x: auto;
+      font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+      font-size: 0.84rem;
+      line-height: 1.6;
+      border: 1px solid var(--color-forest-mid);
+      margin-block: var(--space-4);
+    }
+    .code-box pre {
+      margin: 0;
+      white-space: pre;
+    }
+    .copy-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-top: var(--space-3);
+    }
+    .copy-feedback {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      color: var(--color-forest);
+    }
+  </style>
+</head>
+<body data-base-path="." data-nav-active="proyecto">
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <div id="site-header-mount"></div>
+
+  <nav class="breadcrumbs" aria-label="Ruta de navegación">
+    <div class="container">
+      <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Inicio</a></li>
+        <li class="breadcrumbs__item"><span class="breadcrumbs__current">Integración en Google Sites</span></li>
+      </ol>
+    </div>
+  </nav>
+
+  <main id="contenido-principal">
+    <section class="article-hero">
+      <div class="container article-hero__inner">
+        <span class="kicker">Guía técnica · Compatibilidad con Google Sites</span>
+        <h1 class="article-hero__title">Cómo incorporar el portal en Google Sites mediante iframe</h1>
+        <p class="article-hero__subtitle">
+          El portal <strong>Voces del Territorio</strong> funciona como aplicación web independiente en GitHub Pages y cuenta con modo optimizado (<code>?embed=1</code>) para incrustarse limpiamente en Google Sites conservando toda su navegación, estilos, buscador, gráficos y reproductores multimedia.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container--narrow editorial-prose">
+        <h2 id="codigo-iframe">1. Código iframe listo para copiar en Google Sites</h2>
+        <p>
+          Una vez publicado el repositorio en GitHub Pages, reemplace <code>https://TU-USUARIO.github.io/voces-del-territorio/</code> por la dirección pública real de su sitio. El parámetro <code>?embed=1</code> activa automáticamente la adaptación para iframe y mantiene ese estado al navegar entre integrantes y fases.
+        </p>
+
+        <div class="code-box">
+<pre id="iframe-snippet-code">&lt;!-- ============================================================
+     CÓDIGO DE INTEGRACIÓN PARA GOOGLE SITES (Insertar &gt; Incorporar código)
+     Reemplace la URL en src por su dirección publicada en GitHub Pages
+     ============================================================ --&gt;
+&lt;div style="width:100%;max-width:100%;margin:0 auto;overflow:hidden;border-radius:10px;border:1px solid #E4DACA;background:#FAF7F2;"&gt;
+  &lt;iframe
+    src="https://TU-USUARIO.github.io/voces-del-territorio/index.html?embed=1"
+    title="Voces del Territorio | Géneros Periodísticos UNAD"
+    width="100%"
+    height="1200"
+    style="width:100%;min-height:900px;height:1200px;border:0;display:block;"
+    loading="lazy"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen; web-share"
+    allowfullscreen
+    referrerpolicy="strict-origin-when-cross-origin"
+  &gt;&lt;/iframe&gt;
+&lt;/div&gt;</pre>
+        </div>
+
+        <div class="copy-row">
+          <button type="button" class="btn btn--primary" id="copy-iframe-btn">Copiar código iframe</button>
+          <span id="copy-feedback" class="copy-feedback" aria-live="polite"></span>
+        </div>
+
+        <h2 id="pasos-google-sites">2. Pasos para insertarlo en Google Sites</h2>
+        <ol>
+          <li>Abra su proyecto en <strong>Google Sites</strong> y ubíquese en la página donde desea mostrar el portal.</li>
+          <li>En el panel derecho, seleccione <strong>Insertar → Incorporar</strong> (<em>Embed</em>).</li>
+          <li>Elija la pestaña <strong>Incorporar código</strong> y pegue el bloque anterior (con su URL real de GitHub Pages).<br>
+          <em>Alternativa rápida:</em> también puede usar la pestaña <strong>Por URL</strong> pegando directamente <code>https://TU-USUARIO.github.io/voces-del-territorio/index.html?embed=1</code> y eligiendo «Página completa».</li>
+          <li>Haga clic en <strong>Siguiente → Insertar</strong>.</li>
+          <li>Arrastre los tiradores laterales del bloque en el lienzo de Google Sites hasta cubrir el <strong>100% del ancho disponible</strong> (las 12 columnas de la cuadrícula).</li>
+          <li>Arrastre el borde inferior del bloque hasta alcanzar la altura deseada (recomendado entre <code>1100px</code> y <code>1400px</code> para evitar sensación de encajonamiento).</li>
+        </ol>
+
+        <h2 id="ancho-altura">3. Recomendaciones de ancho y altura</h2>
+        <div class="table-wrap">
+          <table class="editorial-table">
+            <thead>
+              <tr>
+                <th scope="col">Escenario de uso</th>
+                <th scope="col">Ancho recomendado</th>
+                <th scope="col">Altura recomendada</th>
+                <th scope="col">Observación técnica</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Portada completa del portal</td>
+                <td><code>100%</code> (12 columnas en Google Sites)</td>
+                <td><code>1200px</code> a <code>1400px</code></td>
+                <td>Permite recorrer hero, directorio, buscador y publicaciones con desplazamiento fluido dentro del marco.</td>
+              </tr>
+              <tr>
+                <td>Incrustar el perfil de un estudiante específico</td>
+                <td><code>100%</code></td>
+                <td><code>1100px</code> a <code>1300px</code></td>
+                <td>Apunte <code>src</code> a <code>.../autores/yorly-calderon.html?embed=1</code>.</td>
+              </tr>
+              <tr>
+                <td>Incrustar una fase individual (p. ej. Reportaje o Crónica)</td>
+                <td><code>100%</code></td>
+                <td><code>1200px</code> a <code>1500px</code></td>
+                <td>Apunte <code>src</code> a <code>.../publicaciones/yorly-calderon/fase-3-reportaje.html?embed=1</code>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <p class="callout__title">Nota importante sobre reproductores externos dentro del iframe</p>
+          <p style="margin:0;">
+            El atributo <code>allow="... fullscreen; encrypted-media ..."</code> y <code>allowfullscreen</code> permite reproducir correctamente los videos de YouTube (Fases 2 y 4) y el episodio de Spotify (Fase 3) incluso dentro de Google Sites. Adicionalmente, cada recurso multimedia del portal incluye un enlace directo para abrirse en nueva pestaña en caso de restricciones del navegador o red institucional.
+          </p>
+        </div>
+
+        <h2 id="verificacion-movil">4. Cómo comprobar la visualización en dispositivos móviles</h2>
+        <ol>
+          <li>Dentro del editor de Google Sites, pulse el botón superior <strong>Vista previa</strong> (ícono de computador y teléfono).</li>
+          <li>Alterne entre los tres iconos inferiores: <strong>Teléfono</strong>, <strong>Tablet</strong> y <strong>Pantalla grande</strong>.</li>
+          <li>En la vista de <strong>Teléfono</strong>, verifique que:
+            <ul>
+              <li>No aparezca desplazamiento horizontal innecesario fuera del iframe.</li>
+              <li>El botón <strong>Menú</strong> móvil del encabezado abra y cierre correctamente.</li>
+              <li>El buscador y los botones de filtro por género se adapten en varias líneas limpias.</li>
+              <li>Las tablas comparativas permitan deslizar horizontalmente solo la tabla sin romper la página.</li>
+              <li>Los videos de YouTube y el reproductor de Spotify mantengan proporción legible.</li>
+            </ul>
+          </li>
+          <li>Finalmente, publique una prueba de Google Sites y ábrala directamente desde un teléfono físico (Android / iOS) para confirmar la fluidez táctil del desplazamiento.</li>
+        </ol>
+
+        <div style="margin-top:var(--space-6);">
+          <a class="btn btn--outline" href="index.html">← Volver a la portada del portal</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data/portal-data.js"></script>
+  <script src="js/utils/helpers.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.VocesPortal && window.VocesPortal.shell) {
+        window.VocesPortal.shell.init();
+      }
+      var btn = document.getElementById('copy-iframe-btn');
+      var codeEl = document.getElementById('iframe-snippet-code');
+      var feedback = document.getElementById('copy-feedback');
+      if (btn && codeEl) {
+        btn.addEventListener('click', function () {
+          var text = codeEl.textContent || '';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              feedback.textContent = 'Código copiado al portapapeles.';
+            }).catch(function () {
+              feedback.textContent = 'Seleccione y copie manualmente el bloque de código.';
+            });
+          } else {
+            feedback.textContent = 'Seleccione y copie manualmente el bloque de código.';
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

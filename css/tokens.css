@@ -1,0 +1,79 @@
+/* ==========================================================================
+   VOCES DEL TERRITORIO | GÉNEROS PERIODÍSTICOS UNAD
+   tokens.css — Sistema de diseño editorial (Paleta, Tipografía, Escala)
+   ========================================================================== */
+
+:root {
+  /* Paleta editorial: Verde oscuro, Blanco cálido, Crema, Grafito y Tonos tierra */
+  --color-forest: #1A3A2A;
+  --color-forest-deep: #11271C;
+  --color-forest-mid: #28523D;
+  --color-forest-soft: #E8EFEA;
+
+  --color-ivory: #FAF7F2;
+  --color-paper: #FFFFFF;
+  --color-cream: #F1EAE0;
+  --color-sand: #E4DACA;
+  --color-sand-strong: #D5C8B4;
+
+  --color-ink: #1F2421;
+  --color-ink-secondary: #434A46;
+  --color-ink-muted: #656D68;
+
+  --color-terracotta: #A24C30;
+  --color-terracotta-dark: #823A22;
+  --color-terracotta-soft: #F7EAE4;
+
+  --color-earth: #7D5A38;
+  --color-ochre: #B6833E;
+  --color-ochre-soft: #F5ECD9;
+
+  --color-status-published-bg: #E6F0EA;
+  --color-status-published-text: #1A4731;
+  --color-status-pending-bg: #F5ECD9;
+  --color-status-pending-text: #744D16;
+
+  /* Tipografía editorial */
+  --font-display: 'Newsreader', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Escala tipográfica fluida */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-md: 1.0625rem;    /* 17px */
+  --text-lg: 1.25rem;      /* 20px */
+  --text-xl: 1.5rem;       /* 24px */
+  --text-2xl: clamp(1.75rem, 3vw, 2.25rem);
+  --text-3xl: clamp(2.1rem, 4.5vw, 3.15rem);
+
+  /* Espaciado */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+
+  /* Contenedores */
+  --container-max: 1180px;
+  --measure-reading: 68ch;
+
+  /* Bordes y elevación discreta */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(26, 58, 42, 0.05);
+  --shadow-sm: 0 4px 14px rgba(26, 58, 42, 0.06);
+  --shadow-md: 0 10px 28px rgba(26, 58, 42, 0.09);
+
+  /* Transiciones suaves */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-editorial);
+  --transition-base: 280ms var(--ease-editorial);
+}

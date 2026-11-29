@@ -1,0 +1,33 @@
+# ==========================================================================
+# VOCES DEL TERRITORIO | GÉNEROS PERIODÍSTICOS UNAD
+# .gitignore — Excluye documentos privados, referencias originales y basura local
+# ==========================================================================
+
+# Carpeta privada de documentos originales de referencia (NO publicar)
+referencias/
+referencias/**
+
+# Documentos académicos originales y borradores privados
+*.pdf
+*.docx
+*.doc
+*.odt
+*.rtf
+
+# Archivos privados, credenciales o configuraciones locales
+.env
+.env.*
+*.key
+*.pem
+privado/
+borradores/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+*.log
