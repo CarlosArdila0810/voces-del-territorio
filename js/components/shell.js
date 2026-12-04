@@ -133,11 +133,12 @@
       return '<li><a href="' + H.resolveUrl(a.profileUrl) + '">' + H.escapeHtml(a.name) + '</a></li>';
     }).join('');
 
-    const phaseLinks = VP.DATA.publications
-      .filter(function (p) { return p.authorId === 'yorly-calderon'; })
-      .sort(function (a, b) { return a.phaseNumber - b.phaseNumber; })
-      .map(function (p) {
-        return '<li><a href="' + H.resolveUrl(p.url) + '">' + H.escapeHtml(p.phaseLabel + '. ' + p.genre) + '</a></li>';
+    const phaseLinks = (VP.DATA.phases || [])
+      .map(function (ph) {
+        const baseHref = H.resolveUrl('index.html');
+        const sep = baseHref.indexOf('?') !== -1 ? '&' : '?';
+        const href = baseHref + sep + 'genero=' + encodeURIComponent(ph.genre) + '#archivo-publicaciones';
+        return '<li><a href="' + href + '">' + H.escapeHtml(ph.label + '. ' + ph.genre) + '</a></li>';
       }).join('');
 
     mount.innerHTML =

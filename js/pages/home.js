@@ -125,8 +125,17 @@
     let activeGenre = 'Todos';
     let query = '';
 
+    try {
+      const urlGenre = new URLSearchParams(global.location.search).get('genero');
+      if (urlGenre && genres.indexOf(urlGenre) !== -1) {
+        activeGenre = urlGenre;
+      }
+    } catch (e) {
+      // Ignorar si URLSearchParams no está disponible
+    }
+
     chipsMount.innerHTML = genres.map(function (g) {
-      const pressed = g === 'Todos' ? 'true' : 'false';
+      const pressed = g === activeGenre ? 'true' : 'false';
       return '<button type="button" class="filter-chip" data-genre="' + H.escapeHtml(g) + '" aria-pressed="' + pressed + '">' + H.escapeHtml(g) + '</button>';
     }).join('');
 
