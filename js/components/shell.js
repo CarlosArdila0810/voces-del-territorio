@@ -58,7 +58,7 @@
       { key: 'integrantes', label: 'Integrantes', href: H.resolveUrl('index.html#directorio-integrantes') },
       { key: 'publicaciones', label: 'Publicaciones', href: H.resolveUrl('index.html#archivo-publicaciones') },
       { key: 'perfil-yorly', label: 'Yorly Calderón', href: H.resolveUrl('autores/yorly-calderon.html') },
-      { key: 'proyecto', label: 'Propósito académico', href: H.resolveUrl('index.html#proposito-academico') }
+      { key: 'perfil-lorena', label: 'Lorena Cristancho', href: H.resolveUrl('autores/lorena-cristancho.html') }
     ];
 
     const desktopLinks = navItems.map(function (item) {

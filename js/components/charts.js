@@ -102,8 +102,31 @@
     });
   }
 
+  function mountLorenaFase3Charts() {
+    const mount = document.getElementById('lorena-fase3-charts-mount');
+    if (!mount) return;
+
+    const H = VP.helpers;
+    const charts = VP.DATA.lorenaFase3Charts || [];
+
+    mount.innerHTML = charts.map(function (chart) {
+      return (
+        '<section class="chart-panel" aria-label="' + H.escapeHtml(chart.title) + '">' +
+          '<div class="chart-panel__header">' +
+            '<div>' +
+              '<h4 class="chart-panel__title">' + H.escapeHtml(chart.title) + '</h4>' +
+              '<p class="chart-panel__sub">' + H.escapeHtml(chart.subtitle) + '</p>' +
+            '</div>' +
+          '</div>' +
+          '<div class="bar-chart">' + renderBarRows(chart.items, true) + '</div>' +
+        '</section>'
+      );
+    }).join('');
+  }
+
   VP.charts = {
     mountFase2Charts: mountFase2Charts,
-    mountFase3Survey: mountFase3Survey
+    mountFase3Survey: mountFase3Survey,
+    mountLorenaFase3Charts: mountLorenaFase3Charts
   };
 })(window);

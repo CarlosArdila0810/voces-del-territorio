@@ -1,12 +1,6 @@
 /* ==========================================================================
    VOCES DEL TERRITORIO | GÉNEROS PERIODÍSTICOS UNAD
    portal-data.js — Estructura centralizada y escalable de autores, fases y publicaciones
-   ==========================================================================
-   CÓMO AÑADIR UN NUEVO INTEGRANTE:
-   1. Agregue un objeto al arreglo `authors` con un `id` único (ej. 'nombre-apellido').
-   2. Agregue sus publicaciones (Fases 1 a 5) al arreglo `publications`.
-   3. Cree su página de perfil en `autores/<id>.html` (copiando `autores/yorly-calderon.html`)
-      y sus páginas de fase en `publicaciones/<id>/`.
    ========================================================================== */
 
 (function (global) {
@@ -24,7 +18,7 @@
       courseCode: '401110',
       period: 'Periodo académico 2026',
       tutor: 'Juan Francisco García',
-      territory: 'Sur del Huila · Colombia'
+      territory: 'Huila · Colombia'
     },
 
     phases: [
@@ -42,7 +36,7 @@
         label: 'Fase 2',
         genre: 'Noticia',
         shortTitle: 'Noticia',
-        description: 'Análisis cuantitativo de contenido mediático, reportería territorial, noticia escrita y formato telenoticia.'
+        description: 'Análisis de contenido mediático, reportería territorial, noticia escrita y formato telenoticia.'
       },
       {
         number: 3,
@@ -58,7 +52,7 @@
         label: 'Fase 4',
         genre: 'Crónica',
         shortTitle: 'Crónica',
-        description: 'Periodismo narrativo, observación sensorial de historias humanas, guion técnico y crónica audiovisual.'
+        description: 'Periodismo narrativo, observación de historias territoriales, guion técnico y crónica audiovisual.'
       },
       {
         number: 5,
@@ -76,22 +70,41 @@
         name: 'Yorly Darley Calderón Torres',
         shortName: 'Yorly Calderón',
         initials: 'YC',
-        photo: null, // Opcional: ej. 'assets/img/autor-yorly.jpg' cuando se disponga de fotografía autorizada
+        photo: null,
         role: 'Estudiante de Comunicación Social · UNAD',
         territory: 'Pitalito y Bruselas, Sur del Huila',
         courseGroup: '401110A_2204',
         profileUrl: 'autores/yorly-calderon.html',
-        bio: 'Estudiante del programa de Comunicación Social en la Escuela de Ciencias Sociales, Artes y Humanidades (ECSAH) de la UNAD. Sus investigaciones periodísticas abordan la ética informativa, la seguridad y los derechos de las mujeres en Pitalito, la infraestructura vial rural del corregimiento de Bruselas y la vida cotidiana de las familias caficultoras en la vereda Bombonal.',
+        bio: 'Estudiante del programa de Comunicación Social en la Escuela de Ciencias Sociales, Artes y Humanidades (ECSAH) de la UNAD. Sus investigaciones periodísticas abordan la ética informativa, la seguridad y los derechos de las mujeres en Pitalito, la infraestructura vial rural del corregimiento de Bruselas y la vida cotidiana y laboral de las familias caficultoras en la vereda Bombonal.',
         focusTopics: [
           'Ética periodística y posverdad',
           'Seguridad y violencia de género en Pitalito',
           'Infraestructura vial rural en Bruselas',
           'Caficultura familiar en el sur del Huila'
         ]
+      },
+      {
+        id: 'lorena-cristancho',
+        name: 'Lorena Giomara Cristancho Sánchez',
+        shortName: 'Lorena Cristancho',
+        initials: 'LC',
+        photo: null,
+        role: 'Estudiante de Comunicación Social · UNAD',
+        territory: 'Garzón, Huila',
+        courseGroup: '401110A_2204',
+        profileUrl: 'autores/lorena-cristancho.html',
+        bio: 'Estudiante del programa de Comunicación Social en la Escuela de Ciencias Sociales, Artes y Humanidades (ECSAH) de la UNAD. Su portafolio periodístico analiza la cobertura cultural del 65.º Festival del Bambuco, el análisis de contenido sobre emergencias en Córdoba y una línea investigativa continua sobre los cambios de señalización vial, cultura ciudadana y movilidad segura en Garzón, Huila.',
+        focusTopics: [
+          'Ética y cobertura cultural del Festival del Bambuco',
+          'Análisis de contenido (inundaciones en Córdoba)',
+          'Señalización vial y movilidad urbana en Garzón',
+          'Seguridad vial y responsabilidad ciudadana'
+        ]
       }
     ],
 
     publications: [
+      /* ==================== YORLY DARLEY CALDERÓN TORRES ==================== */
       {
         id: 'yorly-fase-1',
         authorId: 'yorly-calderon',
@@ -100,7 +113,7 @@
         genre: 'Ética y Periodismo',
         status: 'published',
         statusLabel: 'Publicado',
-        featured: true,
+        featured: false,
         title: 'Ética periodística, posverdad y comparación de medios: el caso judicial en Pitalito',
         shortTitle: 'Ética, posverdad y comparación de medios',
         subtitle: 'Análisis de Rodrigo-Alsina y Cerqueira (2019), desinformación electoral en Colombia y estudio comparado de tres medios sobre la captura del exalcalde Miguel Antonio Rico Rincón.',
@@ -112,12 +125,11 @@
         coverAlt: 'Mesa de redacción editorial con libreta abierta, pluma estilográfica, prensa impresa, lupa y taza de café colombiano',
         url: 'publicaciones/yorly-calderon/fase-1-etica-y-periodismo.html',
         multimedia: [
-          { type: 'tabla', label: 'Matriz comparativa de 3 medios' },
-          { type: 'fuentes', label: '5 referencias verificables' }
+          { type: 'tabla', label: 'Matriz comparativa de 3 medios' }
         ],
         keywords: [
           'ética', 'posverdad', 'desinformación', 'contrato fiduciario', 'Miguel Antonio Rico Rincón',
-          'Luis Gerardo Ochoa', 'Pitalito', 'El Espectador', 'La Nación', 'Caracol Radio', 'elecciones 2022'
+          'Luis Gerardo Ochoa', 'Pitalito', 'El Espectador', 'La Nación', 'Caracol Radio', 'Yorly'
         ],
         references: [
           {
@@ -150,7 +162,7 @@
         genre: 'Noticia',
         status: 'published',
         statusLabel: 'Publicado',
-        featured: true,
+        featured: false,
         title: 'Alarma por violencia contra la mujer en el sur del Huila',
         shortTitle: 'Violencia de género e inseguridad en Pitalito',
         subtitle: 'Gobernación del Huila activa Mecanismo Articulador ante presuntos feminicidios e inseguridad de género en Pitalito, acompañado de análisis cuantitativo de diez medios y telenoticia.',
@@ -169,7 +181,7 @@
         ],
         keywords: [
           'noticia', 'violencia de género', 'inseguridad', 'mujeres', 'Pitalito', 'Mecanismo Articulador',
-          'Gobernación del Huila', 'Blayin Guevara Sánchez', 'análisis de contenido', 'telenoticia', 'video'
+          'Gobernación del Huila', 'Blayin Guevara Sánchez', 'análisis de contenido', 'telenoticia', 'Yorly'
         ],
         references: [
           {
@@ -225,7 +237,7 @@
         ],
         keywords: [
           'reportaje', 'Bruselas', 'vías rurales', 'vereda Kennedy', 'vereda Holanda', 'río Guachicos',
-          'puente', 'café', 'maquinaria amarilla', 'sondeo', 'Spotify', 'audio reportaje', 'Pitalito'
+          'puente', 'café', 'maquinaria amarilla', 'sondeo', 'Spotify', 'Pitalito', 'Yorly'
         ],
         references: [
           {
@@ -277,11 +289,11 @@
         videoId: 'Rb8FQk7iG7w',
         multimedia: [
           { type: 'video', label: 'Crónica audiovisual en YouTube' },
-          { type: 'guion', label: 'Guion técnico (3 escenas · 3:50)' }
+          { type: 'guion', label: 'Guion técnico (3 escenas)' }
         ],
         keywords: [
           'crónica', 'caficultores', 'café', 'Bombonal', 'finca Tres Esquinas', 'don Mauricio',
-          'doña Amanda', 'sur del Huila', 'Pitalito', 'Acevedo', 'Federación Nacional de Cafeteros', 'guion', 'video'
+          'doña Amanda', 'sur del Huila', 'Pitalito', 'Acevedo', 'Federación Nacional de Cafeteros', 'Yorly'
         ],
         references: [
           {
@@ -316,35 +328,276 @@
         phaseNumber: 5,
         phaseLabel: 'Fase 5',
         genre: 'Editorial',
-        status: 'pending',
-        statusLabel: 'Pendiente de aprobación',
-        featured: false,
-        title: 'Editorial de opinión — Espacio en preparación',
-        shortTitle: 'Editorial (Pendiente de aprobación)',
-        subtitle: 'Estructura académica del género de opinión preparada conforme a la Guía de aprendizaje – Fase 5 (UNAD), en espera del texto definitivo redactado y aprobado por el autor.',
-        excerpt: 'Plantilla estructurada con secciones de autor, título, introducción, argumentación, postura crítica, propuestas y conclusión, lista para incorporar el editorial definitivo.',
-        date: 'Noviembre – Diciembre 2026',
-        readingTime: 'Estructura lista',
-        territory: 'Sur del Huila / Actualidad',
+        status: 'published',
+        statusLabel: 'Publicado',
+        featured: true,
+        title: 'La paradoja del grano de oro: la deuda histórica que no cabe en una taza de café',
+        shortTitle: 'La paradoja del grano de oro',
+        subtitle: 'Editorial crítico sobre la brecha económica y laboral que enfrentan las familias caficultoras del sur del Huila frente a las cifras récord de exportación y el precio final en las ciudades.',
+        excerpt: 'Opinión argumentada que exige políticas públicas reales: subsidio a fertilizantes, precios mínimos de sustentación justos, vías terciarias transitables y protección social para el trabajador agrario.',
+        date: 'Diciembre 2026',
+        readingTime: '4 min de lectura',
+        territory: 'Pitalito · Vereda Bombonal, Huila',
         coverImage: 'assets/img/fase5-editorial.jpg',
         coverAlt: 'Mesa de escritura editorial con hojas de papel crema, pluma estilográfica, gafas y hojas de café en luz matutina',
         url: 'publicaciones/yorly-calderon/fase-5-editorial.html',
         multimedia: [
-          { type: 'opinion', label: 'Estructura editorial Fase 5' }
+          { type: 'opinion', label: 'Editorial de opinión' }
         ],
         keywords: [
-          'editorial', 'opinión', 'Fase 5', 'argumentación', 'postura crítica', 'propuestas', 'UNAD'
+          'editorial', 'opinión', 'café', 'grano de oro', 'relevo generacional', 'seguridad social',
+          'Bombonal', 'Tres Esquinas', 'Pitalito', 'Huila', 'Yorly'
         ],
         references: [
           {
-            citation: 'Universidad Nacional Abierta y a Distancia – UNAD. (2026). Guía de aprendizaje – Fase 5 – Opinión. Curso Géneros Periodísticos (Código 401110). Vicerrectoría Académica y de Investigación.',
+            citation: 'Calderón Torres, Y. D. (2026). La paradoja del grano de oro: la deuda histórica que no cabe en una taza de café. Editorial para el portal Voces del Territorio – Curso Géneros Periodísticos (UNAD).',
+            url: null
+          },
+          {
+            citation: 'Universidad Nacional Abierta y a Distancia – UNAD. (2026). Guía de aprendizaje – Fase 5 – Opinión. Curso Géneros Periodísticos (Código 401110).',
+            url: null
+          }
+        ]
+      },
+
+      /* ==================== LORENA GIOMARA CRISTANCHO SÁNCHEZ ==================== */
+      {
+        id: 'lorena-fase-1',
+        authorId: 'lorena-cristancho',
+        phaseNumber: 1,
+        phaseLabel: 'Fase 1',
+        genre: 'Ética y Periodismo',
+        status: 'published',
+        statusLabel: 'Publicado',
+        featured: false,
+        title: 'Ética periodística, posverdad y comparación de medios: el 65.º Festival del Bambuco 2026',
+        shortTitle: 'Ética, posverdad y Festival del Bambuco',
+        subtitle: 'Reflexión sobre Rodrigo-Alsina y Cerqueira (2019), desinformación electoral (Gutiérrez-Coba y Rodríguez-Pérez, 2023) y análisis comparado de Caracol Radio, Huila Hoy y Radio Nacional de Colombia.',
+        excerpt: 'Estudio sobre cómo los enfoques informativos, festivos y culturales moldean la percepción pública de un mismo acontecimiento regional, subrayando la verificación responsable.',
+        date: 'Agosto 2026',
+        readingTime: '7 min de lectura',
+        territory: 'Huila · Colombia',
+        coverImage: 'assets/img/lorena-bambuco.jpg',
+        coverAlt: 'Sombrero tradicional huilense, pañuelo rojo y tiple acústico sobre una banca de barro junto a vegetación tropical en luz cálida',
+        url: 'publicaciones/lorena-cristancho/fase-1-etica-y-periodismo.html',
+        multimedia: [
+          { type: 'tabla', label: 'Matriz comparativa de 3 medios' }
+        ],
+        keywords: [
+          'ética', 'posverdad', 'Festival del Bambuco', 'San Juan y San Pedro', 'Caracol Radio',
+          'Huila Hoy', 'Radio Nacional de Colombia', 'desinformación', 'Lorena'
+        ],
+        references: [
+          {
+            citation: 'Rodrigo-Alsina, M., & Cerqueira, L. (2019). Periodismo, ética y posverdad. Cuadernos.info, (44), 225–239.',
+            url: 'https://doi.org/10.7764/cdi.44.1418'
+          },
+          {
+            citation: 'Gutiérrez-Coba, L., & Rodríguez-Pérez, C. (2023). Estrategias de posverdad y desinformación en las elecciones presidenciales colombianas 2022. Revista de Comunicación, 22(2), 225–242.',
+            url: 'https://doi.org/10.26441/RC22.2-2023-3270'
+          },
+          {
+            citation: 'Caracol Radio. (2026, 12 de junio). Inicia la edición 65 del Festival del Bambuco en San Juan y San Pedro en el Huila.',
+            url: null
+          },
+          {
+            citation: 'Huila Hoy. (2026, 13 de junio). Con majestuoso despliegue de tradición y cultura inició el 65 Festival del Bambuco.',
+            url: null
+          },
+          {
+            citation: 'Radio Nacional de Colombia. (2026, 25 de junio). Festival del Bambuco: tradición, cultura e identidad del Huila.',
+            url: null
+          }
+        ]
+      },
+      {
+        id: 'lorena-fase-2',
+        authorId: 'lorena-cristancho',
+        phaseNumber: 2,
+        phaseLabel: 'Fase 2',
+        genre: 'Noticia',
+        status: 'published',
+        statusLabel: 'Publicado',
+        featured: true,
+        title: 'Cambios en la señalización vial plantean nuevos retos para la movilidad en Garzón',
+        shortTitle: 'Señalización vial y movilidad en Garzón',
+        subtitle: 'Las modificaciones en la señalización y en el sentido de algunas calles buscan organizar la circulación vehicular en Garzón, Huila; incluye análisis de contenido sobre inundaciones en Córdoba y telenoticia en YouTube.',
+        excerpt: 'Noticia territorial acompañada de entrevistas a un funcionario de tránsito y a la ciudadanía, matriz de verificación, análisis de 10 noticias sobre Córdoba y telenoticia audiovisual.',
+        date: 'Septiembre 2026',
+        readingTime: '9 min de lectura · Video',
+        territory: 'Garzón, Huila',
+        coverImage: 'assets/img/lorena-garzon-vias.jpg',
+        coverAlt: 'Calle del centro de un municipio andino del Huila con iglesia colonial, árboles florecidos y paso peatonal señalizado',
+        url: 'publicaciones/lorena-cristancho/fase-2-noticia.html',
+        videoUrl: 'https://www.youtube.com/watch?v=4FJIsIPT3LE',
+        videoId: '4FJIsIPT3LE',
+        multimedia: [
+          { type: 'video', label: 'Telenoticia en YouTube' },
+          { type: 'datos', label: 'Corpus 10 noticias (Córdoba)' }
+        ],
+        keywords: [
+          'noticia', 'Garzón', 'señalización vial', 'movilidad', 'seguridad vial', 'telenoticia',
+          'inundaciones en Córdoba', 'Krippendorff', 'Ministerio de Transporte', 'Lorena'
+        ],
+        references: [
+          {
+            citation: 'Krippendorff, K. (2019). Content analysis: An introduction to its methodology (4th ed.). SAGE Publications.',
+            url: null
+          },
+          {
+            citation: 'Ministerio de Transporte. (2024). Resolución 20243040045005 del 17 de septiembre de 2024 [Manual de Señalización Vial de Colombia].',
+            url: null
+          },
+          {
+            citation: 'JeaNoticias. (2026, 22 de septiembre). Garzón implementa cambios en la circulación vial en diferentes sectores.',
+            url: null
+          },
+          {
+            citation: 'La Voz de la Región. (2026, 23 de septiembre). Nuevo proceso de reordenamiento del tránsito en Garzón.',
+            url: null
+          }
+        ]
+      },
+      {
+        id: 'lorena-fase-3',
+        authorId: 'lorena-cristancho',
+        phaseNumber: 3,
+        phaseLabel: 'Fase 3',
+        genre: 'Reportaje',
+        status: 'published',
+        statusLabel: 'Publicado',
+        featured: false,
+        title: 'Garzón se mueve: nuevos cambios viales, nuevos retos para la ciudadanía',
+        shortTitle: 'Reportaje: Garzón se mueve',
+        subtitle: 'Reportaje interpretativo sobre los nuevos sentidos viales en las calles 3 a 6 y carreras 9 y 10 de Garzón, el Plan Local de Seguridad Vial, encuesta ciudadana (10 participantes) y guion de pódcast.',
+        excerpt: 'Investigación que contrasta los anuncios de la Alcaldía de Garzón y las cifras de siniestralidad vial con una encuesta exploratoria ciudadana y un pódcast con guion técnico.',
+        date: 'Octubre 2026',
+        readingTime: '10 min de lectura · Audio/Video Canva',
+        territory: 'Garzón, Huila',
+        coverImage: 'assets/img/lorena-garzon-vias.jpg',
+        coverAlt: 'Centro urbano de Garzón, Huila, con señalización de tránsito y circulación cotidiana',
+        url: 'publicaciones/lorena-cristancho/fase-3-reportaje.html',
+        externalMediaUrl: 'https://canva.link/wzq9a9gt2dh3d8s',
+        externalMediaLabel: 'Audio reportaje en Canva',
+        multimedia: [
+          { type: 'audio', label: 'Pódcast / Canva' },
+          { type: 'datos', label: 'Encuesta movilidad (10 resp.)' }
+        ],
+        keywords: [
+          'reportaje', 'Garzón', 'cambios viales', 'Plan Local de Seguridad Vial', 'encuesta',
+          'pódcast', 'La Silla Vacía', 'Daniel Coronell', 'Canva', 'Lorena'
+        ],
+        references: [
+          {
+            citation: 'Alcaldía Municipal de Garzón. (2026, 23 de septiembre). Garzón está cambiando y la movilidad también.',
+            url: 'https://www.garzon-huila.gov.co/noticias/garzon-esta-cambiando-y-la-movilidad-tambien'
+          },
+          {
+            citation: 'La Voz de la Región. (2026, 4 de junio). Garzón adoptó el nuevo Plan Local de Seguridad Vial.',
+            url: 'https://lavozdelaregion.co/garzon-adopto-el-nuevo-plan-local-de-seguridad-vial/'
+          },
+          {
+            citation: 'La Voz de la Región. (2026, 22 de septiembre). Garzón busca transformar su movilidad con nuevo plan vial.',
+            url: 'https://lavozdelaregion.co/garzon-busca-transformar-su-movilidad-con-nuevo-plan-vial/'
+          },
+          {
+            citation: 'Hernández Osorio, C., & Becerra, M. (2020, 28 de septiembre). La Silla reconstruye cómo policías mataron a los tres jóvenes de Verbenal. La Silla Vacía [Reportaje analizado].',
+            url: null
+          },
+          {
+            citation: 'Coronell, D. (2021, 22 de noviembre). Uribe, acorralado: Una investigación de Daniel Coronell. Spotify [Audio reportaje analizado].',
+            url: null
+          }
+        ]
+      },
+      {
+        id: 'lorena-fase-4',
+        authorId: 'lorena-cristancho',
+        phaseNumber: 4,
+        phaseLabel: 'Fase 4',
+        genre: 'Crónica',
+        status: 'published',
+        statusLabel: 'Publicado',
+        featured: false,
+        title: 'Garzón se mueve: cambios en la señalización y nuevos retos para la movilidad',
+        shortTitle: 'Crónica: Garzón se mueve',
+        subtitle: 'Crónica escrita y audiovisual a partir de un recorrido de observación por el centro de Garzón, entrevista del 14 de noviembre de 2026 a un funcionario de tránsito y guion en 6 escenas.',
+        excerpt: 'Relato cronístico sobre la adaptación cotidiana de conductores, motociclistas y peatones en el centro de Garzón, acompañado de guion audiovisual y producción en Canva.',
+        date: 'Noviembre 2026',
+        readingTime: '8 min de lectura · Video Canva',
+        territory: 'Centro de Garzón, Huila',
+        coverImage: 'assets/img/lorena-garzon-editorial.jpg',
+        coverAlt: 'Plaza y avenida arbolada en un municipio andino del Huila al atardecer con peatones caminando con calma',
+        url: 'publicaciones/lorena-cristancho/fase-4-cronica.html',
+        externalMediaUrl: 'https://canva.link/0kcynakh86wjcl5',
+        externalMediaLabel: 'Crónica audiovisual en Canva',
+        multimedia: [
+          { type: 'video', label: 'Crónica audiovisual (Canva)' },
+          { type: 'guion', label: 'Guion en 6 escenas' }
+        ],
+        keywords: [
+          'crónica', 'Garzón', 'señalización vial', 'seguridad vial', 'Leila Guerriero',
+          'Palau-Sampio', 'Canva', 'guion audiovisual', 'Lorena'
+        ],
+        references: [
+          {
+            citation: 'Palau-Sampio, D. (2018). Las identidades de la crónica: hibridez, polisemia y ecos históricos en un género entre la literatura y el periodismo.',
+            url: null
+          },
+          {
+            citation: 'Universidad Nacional Abierta y a Distancia – UNAD. (2026). Guía de actividades y rúbrica de evaluación – Fase 4, Géneros Periodísticos.',
+            url: null
+          },
+          {
+            citation: 'Guerriero, L. El rastro en los huesos [Crónica escrita de referencia citada en la reflexión].',
+            url: null
+          },
+          {
+            citation: 'Zambrano, Á., & Torres, A. (2020). La Roja. Programa Los Informantes, Caracol Televisión [Crónica audiovisual de referencia].',
+            url: null
+          }
+        ]
+      },
+      {
+        id: 'lorena-fase-5',
+        authorId: 'lorena-cristancho',
+        phaseNumber: 5,
+        phaseLabel: 'Fase 5',
+        genre: 'Editorial',
+        status: 'published',
+        statusLabel: 'Publicado',
+        featured: true,
+        title: 'Garzón se mueve: cambios en la señalización y nuevos retos para la movilidad',
+        shortTitle: 'Editorial: Movilidad y vida en Garzón',
+        subtitle: 'Artículo de opinión que plantea la movilidad segura como responsabilidad compartida entre autoridades y ciudadanía: llegar a nuestro destino nunca debe ser más importante que proteger la vida.',
+        excerpt: 'Editorial argumentado sobre por qué los cambios en la señalización vial de Garzón requieren socialización oportuna, controles, educación vial y compromiso ciudadano.',
+        date: 'Diciembre 2026',
+        readingTime: '4 min de lectura',
+        territory: 'Garzón, Huila',
+        coverImage: 'assets/img/lorena-garzon-editorial.jpg',
+        coverAlt: 'Avenida tranquila al atardecer en un municipio andino del Huila simbolizando movilidad segura y convivencia ciudadana',
+        url: 'publicaciones/lorena-cristancho/fase-5-editorial.html',
+        multimedia: [
+          { type: 'opinion', label: 'Editorial de opinión' }
+        ],
+        keywords: [
+          'editorial', 'opinión', 'Garzón', 'movilidad', 'seguridad vial', 'señalización',
+          'educación vial', 'responsabilidad compartida', 'Lorena'
+        ],
+        references: [
+          {
+            citation: 'Cristancho Sánchez, L. G. (2026). Garzón se mueve: cambios en la señalización y nuevos retos para la movilidad. Editorial – Curso Géneros Periodísticos (UNAD).',
+            url: null
+          },
+          {
+            citation: 'Universidad Nacional Abierta y a Distancia – UNAD. (2026). Guía de aprendizaje – Fase 5 – Opinión. Curso Géneros Periodísticos (Código 401110).',
             url: null
           }
         ]
       }
     ],
 
-    /* Datos cuantitativos verificados de la Fase 2 (Tabla 3 del documento base, N = 10 medios) */
+    /* Datos cuantitativos verificados de Yorly — Fase 2 (N = 10 medios) */
     fase2Charts: [
       {
         id: 'titular',
@@ -394,7 +647,7 @@
       }
     ],
 
-    /* Datos exactos del Sondeo de Percepción Vial en Bruselas (Fase 3, n = 51 respuestas) */
+    /* Datos exactos de Yorly — Fase 3 Sondeo de Percepción Vial en Bruselas (n = 51 respuestas) */
     fase3Survey: {
       respondents: 51,
       questions: [
@@ -506,7 +759,55 @@
           ]
         }
       ]
-    }
+    },
+
+    /* Datos exactos de Lorena — Fase 3 Encuesta de movilidad y seguridad vial en Garzón (n = 10) */
+    lorenaFase3Charts: [
+      {
+        id: 'garzon-congestion',
+        title: 'Congestión frecuente',
+        subtitle: 'Encuesta exploratoria en Garzón (15/10/2026 al 24/10/2026 · n = 10)',
+        total: 10,
+        items: [
+          { label: 'Algunas veces', count: 7, pct: 70, color: '#B6833E' },
+          { label: 'Sí', count: 3, pct: 30, color: '#A24C30' },
+          { label: 'No', count: 0, pct: 0, color: '#1A3A2A' }
+        ]
+      },
+      {
+        id: 'garzon-senalizacion',
+        title: 'Señalización clara',
+        subtitle: 'Percepción sobre claridad de las señales de tránsito (n = 10)',
+        total: 10,
+        items: [
+          { label: 'No', count: 8, pct: 80, color: '#A24C30' },
+          { label: 'Algunas veces', count: 2, pct: 20, color: '#B6833E' },
+          { label: 'Sí', count: 0, pct: 0, color: '#1A3A2A' }
+        ]
+      },
+      {
+        id: 'garzon-prioridad',
+        title: 'Prioridad de mejora',
+        subtitle: 'Acciones priorizadas por los participantes (n = 10)',
+        total: 10,
+        items: [
+          { label: 'Mejorar señalización', count: 8, pct: 80, color: '#1A3A2A' },
+          { label: 'Espacios para peatones', count: 2, pct: 20, color: '#7D5A38' },
+          { label: 'Otras opciones (estacionamiento, control, educación vial)', count: 0, pct: 0, color: '#9BA39E' }
+        ]
+      },
+      {
+        id: 'garzon-peatones',
+        title: 'Riesgos para peatones',
+        subtitle: 'Percepción de riesgo peatonal en el casco urbano (n = 10)',
+        total: 10,
+        items: [
+          { label: 'Sí', count: 10, pct: 100, color: '#A24C30' },
+          { label: 'Algunas veces', count: 0, pct: 0, color: '#B6833E' },
+          { label: 'No', count: 0, pct: 0, color: '#1A3A2A' }
+        ]
+      }
+    ]
   };
 
   global.VocesPortal = global.VocesPortal || {};

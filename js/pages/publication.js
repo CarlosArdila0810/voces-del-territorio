@@ -131,6 +131,7 @@
     if (VP.charts) {
       VP.charts.mountFase2Charts();
       VP.charts.mountFase3Survey();
+      VP.charts.mountLorenaFase3Charts();
     }
   });
 })(window);

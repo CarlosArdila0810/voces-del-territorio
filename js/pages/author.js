@@ -102,6 +102,21 @@
           '</div>'
         );
       }
+      if (p.externalMediaUrl) {
+        mediaCards.push(
+          '<div class="media-box" style="margin:0;display:flex;flex-direction:column;justify-content:space-between;">' +
+            '<div>' +
+              '<span class="badge badge--forest" style="margin-bottom:0.45rem;">' + H.escapeHtml(p.phaseLabel + ' · ' + (p.externalMediaLabel || 'Producción digital')) + '</span>' +
+              '<h3 class="media-box__title" style="margin-bottom:0.65rem;">' + H.escapeHtml(p.title) + '</h3>' +
+              '<p style="font-size:0.88rem;color:var(--color-ink-secondary);margin-bottom:1rem;">' + H.escapeHtml(p.excerpt) + '</p>' +
+            '</div>' +
+            '<div class="media-box__footer" style="margin-top:auto;">' +
+              '<a class="btn btn--subtle btn--sm" href="' + H.resolveUrl(p.url) + '">Abrir publicación</a>' +
+              '<a class="btn btn--primary btn--sm" href="' + H.escapeHtml(p.externalMediaUrl) + '" target="_blank" rel="noopener noreferrer">Abrir en Canva ↗</a>' +
+            '</div>' +
+          '</div>'
+        );
+      }
     });
 
     // Referencias consolidadas por fase

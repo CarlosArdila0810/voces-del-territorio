@@ -64,6 +64,11 @@
         return '<a class="phase-chip" href="' + H.resolveUrl(p.url) + '">' + H.escapeHtml(p.phaseLabel + ': ' + p.genre) + '</a>';
       }).join('');
 
+      const pendingCount = pubs.length - publishedCount;
+      const phasesSummary = pendingCount > 0
+        ? 'Fases disponibles (' + publishedCount + ' publicadas · ' + pendingCount + ' en preparación)'
+        : 'Portafolio completo (' + publishedCount + ' de ' + pubs.length + ' fases publicadas)';
+
       return (
         '<article class="author-card">' +
           '<div class="author-card__top">' +
@@ -76,7 +81,7 @@
           '</div>' +
           '<p class="author-card__bio">' + H.escapeHtml(author.bio) + '</p>' +
           '<div>' +
-            '<p style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-ink-muted);margin-bottom:0.5rem;">Fases disponibles (' + publishedCount + ' publicadas · 1 en preparación)</p>' +
+            '<p style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-ink-muted);margin-bottom:0.5rem;">' + H.escapeHtml(phasesSummary) + '</p>' +
             '<div class="author-card__phases">' + phaseChips + '</div>' +
           '</div>' +
           '<div class="author-card__footer">' +
@@ -88,11 +93,10 @@
     }).join('');
 
     const scalableSlot =
-      '<aside class="author-card author-card--slot" aria-label="Arquitectura preparada para nuevos integrantes">' +
+      '<aside class="author-card author-card--slot" style="grid-column:1 / -1;" aria-label="Arquitectura preparada para nuevos integrantes">' +
         '<span class="kicker">Directorio escalable</span>' +
-        '<h3 class="author-card__name" style="margin-top:0.4rem;">Espacio preparado para nuevos integrantes del grupo</h3>' +
-        '<p class="author-card__bio">El portal está diseñado con una arquitectura modular centralizada. Cuando otros estudiantes del grupo colaborativo entreguen y aprueben sus producciones, sus perfiles y cinco fases se incorporan directamente desde <code>js/data/portal-data.js</code> sin reconstruir el sitio.</p>' +
-        '<p style="font-size:0.8rem;color:var(--color-ink-muted);margin:0;">Por rigor ético y académico, no se publican perfiles ni nombres ficticios.</p>' +
+        '<h3 class="author-card__name" style="margin-top:0.4rem;">Arquitectura preparada para incorporar más integrantes del grupo</h3>' +
+        '<p class="author-card__bio">Cuando otros compañeros entreguen y aprueben sus producciones, sus perfiles y cinco fases se integran desde <code>js/data/portal-data.js</code> sin reconstruir el portal.</p>' +
       '</aside>';
 
     mount.innerHTML = cards + scalableSlot;
