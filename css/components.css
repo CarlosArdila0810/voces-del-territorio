@@ -1219,3 +1219,41 @@
   text-align: center;
   color: var(--color-ink-secondary);
 }
+
+/* ---------- GALERÍA DE REGISTRO FOTOGRÁFICO DE CAMPO ---------- */
+.photo-gallery {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: 1fr;
+  margin-block: var(--space-5);
+}
+
+@media (min-width: 600px) {
+  .photo-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.photo-gallery__card {
+  margin: 0;
+  background-color: var(--color-paper);
+  border: 1px solid var(--color-sand);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+}
+
+.photo-gallery__card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.photo-gallery__card figcaption {
+  padding: 0.65rem 0.85rem;
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  color: var(--color-ink-secondary);
+  border-top: 1px solid var(--color-sand);
+}
+

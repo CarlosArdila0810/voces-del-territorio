@@ -426,8 +426,8 @@
         date: 'Septiembre 2026',
         readingTime: '9 min de lectura · Video',
         territory: 'Garzón, Huila',
-        coverImage: 'assets/img/lorena-garzon-vias.jpg',
-        coverAlt: 'Calle del centro de un municipio andino del Huila con iglesia colonial, árboles florecidos y paso peatonal señalizado',
+        coverImage: 'assets/img/lorena-garzon-catedral.jpg',
+        coverAlt: 'Catedral y parque principal del municipio de Garzón, Huila, al atardecer con guayacanes rosados en flor',
         url: 'publicaciones/lorena-cristancho/fase-2-noticia.html',
         videoUrl: 'https://www.youtube.com/watch?v=4FJIsIPT3LE',
         videoId: '4FJIsIPT3LE',
@@ -474,8 +474,8 @@
         date: 'Octubre 2026',
         readingTime: '10 min de lectura · Audio/Video Canva',
         territory: 'Garzón, Huila',
-        coverImage: 'assets/img/lorena-garzon-vias.jpg',
-        coverAlt: 'Centro urbano de Garzón, Huila, con señalización de tránsito y circulación cotidiana',
+        coverImage: 'assets/img/lorena-garzon-senalizacion.jpg',
+        coverAlt: 'Señalización direccional de Calle 7 y Carrera 9 en el centro de Garzón, Huila, junto al parque principal',
         url: 'publicaciones/lorena-cristancho/fase-3-reportaje.html',
         externalMediaUrl: 'https://canva.link/wzq9a9gt2dh3d8s',
         externalMediaLabel: 'Audio reportaje en Canva',
@@ -526,14 +526,14 @@
         date: 'Noviembre 2026',
         readingTime: '8 min de lectura · Video Canva',
         territory: 'Centro de Garzón, Huila',
-        coverImage: 'assets/img/lorena-garzon-editorial.jpg',
-        coverAlt: 'Plaza y avenida arbolada en un municipio andino del Huila al atardecer con peatones caminando con calma',
+        coverImage: 'assets/img/lorena-garzon-centro-3.jpg',
+        coverAlt: 'Esquina del centro de Garzón, Huila, con paso peatonal, señal de prohibido parquear y circulación cotidiana',
         url: 'publicaciones/lorena-cristancho/fase-4-cronica.html',
         externalMediaUrl: 'https://canva.link/0kcynakh86wjcl5',
         externalMediaLabel: 'Crónica audiovisual en Canva',
         multimedia: [
           { type: 'video', label: 'Crónica audiovisual (Canva)' },
-          { type: 'guion', label: 'Guion en 6 escenas' }
+          { type: 'galeria', label: 'Galería (6 fotos de campo)' }
         ],
         keywords: [
           'crónica', 'Garzón', 'señalización vial', 'seguridad vial', 'Leila Guerriero',
@@ -574,8 +574,8 @@
         date: 'Diciembre 2026',
         readingTime: '4 min de lectura',
         territory: 'Garzón, Huila',
-        coverImage: 'assets/img/lorena-garzon-editorial.jpg',
-        coverAlt: 'Avenida tranquila al atardecer en un municipio andino del Huila simbolizando movilidad segura y convivencia ciudadana',
+        coverImage: 'assets/img/lorena-garzon-centro-2.jpg',
+        coverAlt: 'Peatón cruzando el parque principal de Garzón, Huila, frente a la catedral en el sector centro del municipio',
         url: 'publicaciones/lorena-cristancho/fase-5-editorial.html',
         multimedia: [
           { type: 'opinion', label: 'Editorial de opinión' }
