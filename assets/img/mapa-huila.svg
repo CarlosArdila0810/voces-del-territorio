@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="mapa-huila-titulo mapa-huila-desc" class="huila-map-svg">
+  <title id="mapa-huila-titulo">Mapa del departamento del Huila: cobertura territorial en Garzón, Pitalito y Bruselas</title>
+  <desc id="mapa-huila-desc">Mapa editorial del departamento del Huila en Colombia que destaca las zonas de cobertura del portal Voces del Territorio: Garzón en el centro del departamento, y Pitalito junto con el corregimiento de Bruselas en el sur del Huila.</desc>
+  <defs>
+    <clipPath id="huila-canvas-clip">
+      <rect x="0" y="0" width="720" height="450"/>
+    </clipPath>
+    <clipPath id="huila-shape-clip">
+      <path d="M443.5,45.9L437.4,48.7L435.8,43.0L437.5,34.0L432.6,31.5L425.2,31.2L422.5,28.2L422.9,32.6L419.5,41.2L413.4,48.5L399.6,57.8L395.4,63.3L395.0,67.0L391.6,67.7L388.6,71.6L390.5,77.6L387.5,81.9L382.8,82.4L381.2,86.9L384.1,96.6L375.8,102.6L369.8,113.8L359.8,122.6L344.0,124.8L331.8,121.6L334.1,118.4L334.2,107.1L338.4,106.3L336.7,98.9L319.1,97.8L317.4,101.9L314.2,102.3L314.8,106.0L312.9,107.0L310.2,106.2L310.2,102.4L305.3,101.4L303.1,103.1L301.2,109.6L289.8,100.5L287.5,104.0L282.1,102.4L279.9,108.4L273.5,108.6L269.0,112.9L268.3,111.2L262.8,110.5L261.2,116.3L254.7,117.5L255.5,120.7L246.1,133.8L246.8,137.7L244.1,145.4L246.1,147.7L238.4,159.1L242.1,163.1L241.8,165.3L236.3,172.8L231.1,174.1L226.1,172.9L224.7,177.1L214.9,181.7L214.0,186.5L203.9,193.7L200.5,194.0L196.3,192.8L193.8,189.4L191.0,189.8L186.6,185.3L182.0,186.0L176.1,175.0L170.3,176.5L169.2,182.0L170.8,184.7L180.4,193.4L198.4,208.4L202.9,208.7L216.1,215.7L217.1,219.8L215.4,225.9L210.0,230.8L209.6,234.7L201.7,246.0L205.8,259.8L199.2,264.8L197.8,269.2L193.6,269.3L189.5,266.2L187.0,260.6L177.9,256.5L167.7,273.8L159.8,271.4L156.6,273.0L152.7,277.5L149.2,292.2L153.6,304.0L148.1,308.3L138.6,308.3L126.8,295.2L122.6,293.9L112.8,296.1L110.6,294.7L104.9,308.6L100.2,310.3L100.7,321.8L94.8,325.0L91.0,320.6L79.6,318.8L73.8,325.4L76.1,331.0L74.4,335.9L76.3,337.1L76.3,340.0L68.0,346.6L70.0,351.4L68.9,354.8L74.4,357.9L74.5,364.0L80.9,370.0L92.4,372.1L100.5,377.6L102.6,383.8L102.0,389.3L110.5,384.8L111.4,387.9L108.9,399.3L116.9,399.5L124.7,395.5L128.8,400.4L137.2,399.2L140.4,413.7L142.3,414.8L147.4,412.9L153.7,417.8L161.5,414.2L166.0,415.1L168.9,413.3L177.3,400.7L191.0,390.0L197.5,390.7L203.3,385.5L218.5,378.7L224.6,365.7L233.1,357.9L238.3,345.4L246.1,334.3L249.9,332.3L254.1,321.6L268.9,316.2L272.3,310.0L269.9,303.8L274.8,300.0L278.1,289.3L284.0,287.8L287.7,281.3L292.0,280.7L296.1,271.8L302.3,266.9L305.8,260.8L305.3,254.6L314.2,254.2L313.9,251.0L321.3,240.2L317.8,232.9L321.4,224.7L318.3,222.5L319.1,219.3L329.3,218.1L333.2,215.2L345.8,197.5L371.2,170.3L374.8,163.9L379.5,161.5L380.0,157.2L385.2,155.1L390.9,148.0L392.9,141.1L398.1,140.3L400.2,137.8L401.9,131.9L408.1,123.7L407.3,119.0L409.5,116.5L405.8,109.7L409.9,102.0L410.3,97.4L406.3,92.1L413.4,83.1L420.0,81.0L428.7,62.9L441.2,51.8L443.5,45.9Z"/>
+    </clipPath>
+    <linearGradient id="huila-fill-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#28523D"/>
+      <stop offset="55%" stop-color="#1D402F"/>
+      <stop offset="100%" stop-color="#143022"/>
+    </linearGradient>
+    <filter id="huila-shadow" x="-12%" y="-12%" width="128%" height="128%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#11271C" flood-opacity="0.22"/>
+    </filter>
+    <pattern id="map-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#E2D8C7" stroke-width="0.6" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="720" height="450" fill="#F6F1E7"/>
+  <rect x="0" y="0" width="720" height="450" fill="url(#map-grid)"/>
+
+  <!-- Departamentos vecinos como contexto geográfico discreto -->
+  <g clip-path="url(#huila-canvas-clip)" opacity="0.72">
+    <path d="M280.4,-135.1L272.5,-102.1L256.7,-92.8L245.9,-75.5L242.7,-45.8L217.1,-14.4L218.6,-7.4L175.2,63.4L164.0,111.7L167.4,129.5L155.7,154.2L170.3,171.4L168.8,182.1L176.1,175.0L182.0,186.0L198.5,193.9L238.4,170.5L246.1,133.8L262.8,110.5L289.8,100.5L301.2,109.6L305.3,101.4L312.9,107.0L319.1,97.8L333.8,98.4L338.4,106.3L331.8,121.6L359.8,122.6L384.1,96.6L381.2,86.9L388.6,71.6L422.9,32.6L424.4,-5.8L433.3,-18.0L425.7,-39.0L414.1,-43.8L402.9,-32.0L381.7,-46.5L362.8,-47.7L380.5,-84.4L374.8,-121.5L387.7,-132.7L386.6,-160.7L394.0,-165.3L387.8,-169.7L389.4,-217.2L373.6,-222.8L342.5,-218.5L324.5,-195.7L295.3,-192.0L285.9,-182.5L289.5,-146.7L280.4,-135.1Z" fill="#EFE8DA" stroke="#D8CCB8" stroke-width="1"/>
+    <path d="M389.4,-217.2L387.8,-169.7L394.0,-165.3L386.6,-160.7L387.7,-132.7L374.8,-121.5L380.5,-84.4L362.9,-47.1L381.7,-46.5L402.9,-32.0L414.1,-43.8L425.7,-39.0L433.3,-18.0L424.4,-5.8L422.5,28.2L437.5,34.0L437.4,48.7L453.0,16.5L458.3,-20.3L470.6,-13.4L479.6,-39.4L477.1,-62.6L487.0,-84.7L476.5,-107.8L487.2,-111.1L484.1,-117.9L501.4,-140.7L514.2,-135.4L508.6,-106.5L514.6,-100.7L495.1,-71.9L497.5,-57.9L488.5,-41.5L496.1,-21.7L489.7,1.2L525.5,-23.5L558.1,-32.3L546.2,-67.7L578.8,-93.6L587.8,-87.7L581.5,-76.8L591.8,-49.9L604.7,-45.6L624.5,-52.9L661.0,-34.9L675.6,-123.7L666.4,-110.7L646.7,-113.6L646.4,-122.7L632.3,-122.6L615.9,-147.8L592.8,-150.7L603.0,-193.6L593.6,-216.3L581.8,-222.6L583.4,-236.4L553.1,-251.6L547.4,-266.1L529.8,-258.0L531.3,-245.0L510.4,-230.6L497.7,-248.5L492.9,-242.1L479.9,-253.1L471.0,-251.3L472.8,-261.3L460.7,-274.5L467.0,-286.7L457.3,-310.9L440.6,-297.9L427.3,-303.7L402.5,-296.8L408.2,-287.0L399.6,-255.6L403.4,-244.0L389.4,-217.2Z" fill="#EFE8DA" stroke="#D8CCB8" stroke-width="1"/>
+    <path d="M355.4,187.8L379.1,183.3L384.0,192.9L399.1,190.7L409.2,214.8L405.6,222.3L413.8,229.9L397.6,249.3L403.5,257.8L389.6,295.7L398.2,293.2L402.4,306.1L413.9,308.9L410.6,330.1L418.2,367.8L477.6,381.9L479.2,390.7L495.1,393.9L498.8,403.0L514.3,400.4L517.4,410.0L538.3,400.3L572.2,407.8L572.6,292.0L579.5,277.8L587.0,281.7L594.5,276.2L597.3,285.5L607.4,284.6L609.1,276.2L609.8,286.5L613.8,281.5L619.3,287.0L622.7,279.5L623.4,286.9L627.8,280.8L642.9,283.1L638.8,277.2L647.4,273.1L656.7,280.0L663.1,272.0L665.6,277.3L695.5,263.1L691.9,254.2L714.6,238.0L727.5,245.3L738.2,236.2L743.6,244.9L749.6,235.7L754.2,243.0L763.3,222.6L774.3,224.9L774.1,217.8L785.2,218.7L799.8,206.1L808.0,209.6L810.3,201.9L821.7,210.7L819.6,195.3L831.3,190.9L840.8,202.2L857.2,205.8L883.3,199.8L884.2,192.7L891.6,203.1L894.5,189.6L905.1,199.4L912.1,194.1L914.3,202.9L925.7,193.5L944.3,197.0L945.3,189.2L957.4,198.1L963.2,190.7L964.9,196.1L968.9,184.9L975.3,194.4L992.8,188.3L1011.1,192.0L1011.1,-155.6L987.9,-137.1L899.7,-96.2L886.8,-97.4L856.6,-64.1L813.9,-72.3L785.4,-52.6L781.3,-58.7L774.2,-52.3L764.1,-56.9L757.3,-50.0L728.1,-50.8L677.9,-111.4L675.6,-123.7L661.0,-34.9L624.5,-52.9L604.7,-45.6L591.8,-49.9L581.5,-76.8L587.8,-87.7L571.8,-91.0L546.2,-67.7L558.1,-32.3L510.1,-15.6L492.4,1.7L477.1,0.4L460.0,22.4L463.8,32.5L447.5,40.5L406.3,92.1L409.5,116.5L400.2,137.8L355.4,187.8Z" fill="#EFE8DA" stroke="#D8CCB8" stroke-width="1"/>
+    <path d="M164.5,133.9L141.6,133.1L135.1,125.0L95.8,116.0L86.8,151.4L70.9,156.5L67.1,150.3L60.8,155.1L49.5,150.7L42.6,132.2L19.7,137.8L14.5,152.5L-12.9,140.4L-35.6,153.7L-49.7,142.3L-57.7,147.3L-68.8,128.9L-76.8,136.4L-87.7,134.9L-109.3,164.2L-115.4,177.3L-108.3,175.7L-114.8,189.5L-109.2,196.8L-115.8,195.3L-125.7,206.9L-120.8,210.9L-131.3,214.2L-127.2,231.2L-132.7,233.4L-139.1,222.4L-150.2,226.3L-146.6,238.0L-153.7,233.2L-152.1,271.2L-138.5,311.8L-121.6,319.4L-78.8,308.9L-74.0,293.5L-55.7,298.4L-48.3,308.8L-52.9,332.9L-30.5,350.6L-44.9,367.8L-52.2,396.3L-36.4,400.6L-21.5,395.6L-19.1,400.9L15.0,388.3L32.3,409.0L28.3,423.4L16.0,427.2L17.6,453.6L64.2,434.9L76.5,446.4L81.3,505.9L102.1,519.2L134.1,518.4L142.8,508.1L161.3,507.8L153.2,495.4L130.1,491.3L122.8,482.4L148.8,419.6L140.4,413.7L137.8,399.6L108.9,399.3L110.5,384.8L102.0,389.3L100.5,377.6L74.5,364.0L68.0,346.6L76.8,338.4L73.8,325.4L80.3,318.6L100.7,321.8L110.6,294.7L126.8,295.2L138.6,308.3L149.7,307.4L152.7,277.5L167.7,273.8L177.9,256.5L197.8,269.2L205.8,259.8L201.9,245.4L217.1,219.8L168.3,181.4L170.3,171.4L155.7,154.2L164.5,133.9Z" fill="#EFE8DA" stroke="#D8CCB8" stroke-width="1"/>
+    <path d="M969.4,663.6L956.1,650.9L951.4,658.8L944.1,651.0L933.7,661.9L934.2,654.4L924.3,654.3L929.3,645.7L916.1,651.3L918.4,645.9L901.4,635.9L904.8,628.6L898.8,634.0L890.4,625.8L894.0,619.7L879.6,623.1L884.1,613.4L878.8,605.1L867.6,605.3L864.6,585.5L862.3,590.8L852.3,581.0L854.7,570.7L839.6,570.8L842.4,564.8L832.7,556.9L816.8,562.5L812.0,548.5L808.4,552.6L801.6,544.9L805.1,533.8L798.5,539.8L796.7,525.1L787.6,526.1L790.3,519.2L776.7,498.8L767.3,500.9L743.9,481.4L741.9,486.6L730.8,480.7L726.6,490.4L723.0,481.3L715.0,481.9L706.0,488.1L706.4,507.9L670.7,530.3L617.5,487.0L612.0,463.1L592.4,443.9L572.2,407.8L538.3,400.3L517.4,410.0L514.3,400.4L498.8,403.0L495.1,393.9L479.2,390.7L477.6,381.9L418.2,367.8L410.6,330.1L413.9,308.9L402.4,306.1L398.2,293.2L389.6,295.7L403.5,257.8L397.6,249.3L413.8,228.8L405.6,222.3L409.2,214.8L400.3,192.2L384.0,192.9L379.1,183.3L355.4,187.8L333.2,215.2L319.1,219.3L321.3,240.2L314.2,254.2L305.3,254.6L292.0,280.7L278.1,289.3L268.9,316.2L254.1,321.6L218.5,378.7L189.9,390.7L166.0,415.1L145.5,412.4L148.8,419.6L137.5,457.6L122.2,473.4L130.1,491.3L187.2,507.1L183.0,516.4L199.4,532.9L208.5,530.4L215.4,540.2L234.8,533.1L252.3,541.2L257.0,551.5L274.8,557.3L286.8,551.2L298.9,559.2L297.6,569.3L308.5,581.8L306.8,600.4L326.3,595.2L326.4,602.1L339.5,600.6L347.0,611.9L341.3,617.1L347.6,629.9L343.6,636.1L390.8,647.4L399.1,655.5L399.5,666.0L393.1,667.0L402.4,672.7L394.5,676.2L402.7,684.5L398.8,692.9L409.0,691.6L406.6,697.6L424.0,704.2L426.4,697.8L429.8,706.1L437.0,694.8L442.2,698.6L438.7,706.5L454.9,700.8L469.2,707.3L465.2,717.1L474.5,723.1L480.0,718.2L483.5,727.7L494.0,722.0L511.9,740.0L546.0,752.7L562.4,747.4L575.4,753.7L573.5,760.5L585.2,758.8L587.7,770.8L593.4,765.7L601.3,772.7L628.2,768.8L649.8,789.4L671.4,788.8L681.8,772.5L697.7,787.5L726.9,777.4L758.6,802.9L780.5,778.8L794.9,791.6L809.6,788.9L828.2,744.4L847.7,728.1L896.8,725.4L905.4,696.1L922.8,683.7L956.7,677.4L969.4,663.6Z" fill="#EFE8DA" stroke="#D8CCB8" stroke-width="1"/>
+  </g>
+
+  <g font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.6" fill="#9A8F7D">
+    <text x="158" y="130" text-anchor="middle">TOLIMA</text>
+    <text x="58" y="256" text-anchor="middle">CAUCA</text>
+    <text x="378" y="424" text-anchor="middle">CAQUETÁ</text>
+    <text x="424" y="178" text-anchor="middle">META</text>
+  </g>
+
+  <!-- Silueta oficial del Departamento del Huila -->
+  <g filter="url(#huila-shadow)">
+    <path d="M443.5,45.9L437.4,48.7L435.8,43.0L437.5,34.0L432.6,31.5L425.2,31.2L422.5,28.2L422.9,32.6L419.5,41.2L413.4,48.5L399.6,57.8L395.4,63.3L395.0,67.0L391.6,67.7L388.6,71.6L390.5,77.6L387.5,81.9L382.8,82.4L381.2,86.9L384.1,96.6L375.8,102.6L369.8,113.8L359.8,122.6L344.0,124.8L331.8,121.6L334.1,118.4L334.2,107.1L338.4,106.3L336.7,98.9L319.1,97.8L317.4,101.9L314.2,102.3L314.8,106.0L312.9,107.0L310.2,106.2L310.2,102.4L305.3,101.4L303.1,103.1L301.2,109.6L289.8,100.5L287.5,104.0L282.1,102.4L279.9,108.4L273.5,108.6L269.0,112.9L268.3,111.2L262.8,110.5L261.2,116.3L254.7,117.5L255.5,120.7L246.1,133.8L246.8,137.7L244.1,145.4L246.1,147.7L238.4,159.1L242.1,163.1L241.8,165.3L236.3,172.8L231.1,174.1L226.1,172.9L224.7,177.1L214.9,181.7L214.0,186.5L203.9,193.7L200.5,194.0L196.3,192.8L193.8,189.4L191.0,189.8L186.6,185.3L182.0,186.0L176.1,175.0L170.3,176.5L169.2,182.0L170.8,184.7L180.4,193.4L198.4,208.4L202.9,208.7L216.1,215.7L217.1,219.8L215.4,225.9L210.0,230.8L209.6,234.7L201.7,246.0L205.8,259.8L199.2,264.8L197.8,269.2L193.6,269.3L189.5,266.2L187.0,260.6L177.9,256.5L167.7,273.8L159.8,271.4L156.6,273.0L152.7,277.5L149.2,292.2L153.6,304.0L148.1,308.3L138.6,308.3L126.8,295.2L122.6,293.9L112.8,296.1L110.6,294.7L104.9,308.6L100.2,310.3L100.7,321.8L94.8,325.0L91.0,320.6L79.6,318.8L73.8,325.4L76.1,331.0L74.4,335.9L76.3,337.1L76.3,340.0L68.0,346.6L70.0,351.4L68.9,354.8L74.4,357.9L74.5,364.0L80.9,370.0L92.4,372.1L100.5,377.6L102.6,383.8L102.0,389.3L110.5,384.8L111.4,387.9L108.9,399.3L116.9,399.5L124.7,395.5L128.8,400.4L137.2,399.2L140.4,413.7L142.3,414.8L147.4,412.9L153.7,417.8L161.5,414.2L166.0,415.1L168.9,413.3L177.3,400.7L191.0,390.0L197.5,390.7L203.3,385.5L218.5,378.7L224.6,365.7L233.1,357.9L238.3,345.4L246.1,334.3L249.9,332.3L254.1,321.6L268.9,316.2L272.3,310.0L269.9,303.8L274.8,300.0L278.1,289.3L284.0,287.8L287.7,281.3L292.0,280.7L296.1,271.8L302.3,266.9L305.8,260.8L305.3,254.6L314.2,254.2L313.9,251.0L321.3,240.2L317.8,232.9L321.4,224.7L318.3,222.5L319.1,219.3L329.3,218.1L333.2,215.2L345.8,197.5L371.2,170.3L374.8,163.9L379.5,161.5L380.0,157.2L385.2,155.1L390.9,148.0L392.9,141.1L398.1,140.3L400.2,137.8L401.9,131.9L408.1,123.7L407.3,119.0L409.5,116.5L405.8,109.7L409.9,102.0L410.3,97.4L406.3,92.1L413.4,83.1L420.0,81.0L428.7,62.9L441.2,51.8L443.5,45.9Z" fill="url(#huila-fill-grad)" stroke="#C59656" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Curso del Río Magdalena dentro del Huila -->
+  <g clip-path="url(#huila-shape-clip)">
+    <path d="M116.3,372.8L141.8,362.6L170.7,352.4L197.9,338.8L220.0,320.1L231.9,299.6L243.9,274.1L255.8,248.6L271.1,226.4L286.4,204.3L294.9,183.9L303.4,158.3L313.6,131.1L308.5,107.3L310.2,78.3" fill="none" stroke="#85B3A0" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.65"/>
+  </g>
+  <text x="275" y="256" transform="rotate(-62 275 256)" font-family="'Source Serif 4', Georgia, serif" font-style="italic" font-size="9.5" fill="#BBD6C9" opacity="0.9">Río Magdalena</text>
+
+  <!-- Rosa de los vientos -->
+  <g transform="translate(36, 40)" opacity="0.86">
+    <circle cx="0" cy="0" r="15" fill="#FAF7F2" stroke="#D5C8B4" stroke-width="1"/>
+    <polygon points="0,-10 3.2,0 0,-2.2 -3.2,0" fill="#A24C30"/>
+    <polygon points="0,10 3.2,0 0,2.2 -3.2,0" fill="#1A3A2A" opacity="0.45"/>
+    <text x="0" y="-18" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="700" fill="#1A3A2A">N</text>
+  </g>
+
+  <!-- Neiva (referencia departamental) -->
+  <g>
+    <circle cx="296.2" cy="184.3" r="3.6" fill="#FAF7F2" stroke="#1A3A2A" stroke-width="1.4"/>
+    <text x="305.2" y="187.3" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#F3EDE2">Neiva</text>
+    <text x="305.2" y="197.8" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="8.2" fill="#BFD2C6">Capital del Huila</text>
+  </g>
+
+  <!-- Ruta editorial entre los territorios cubiertos -->
+  <path d="M237.2,308.8 Q212,340 165.5,367.1 L144.5,380.2" fill="none" stroke="#E8B979" stroke-width="1.6" stroke-dasharray="4 3" stroke-opacity="0.92"/>
+
+  <!-- GARZÓN -->
+  <a href="autores/lorena-cristancho.html" class="map-hotspot" aria-label="Garzón: consultar publicaciones de Lorena Giomara Cristancho Sánchez">
+    <circle cx="237.2" cy="308.8" r="12" fill="#A24C30" fill-opacity="0.28"/>
+    <circle cx="237.2" cy="308.8" r="6.2" fill="#A24C30" stroke="#FAF7F2" stroke-width="2"/>
+    <line x1="245.2" y1="308.8" x2="294" y2="308.8" stroke="#A24C30" stroke-width="1.3"/>
+    <rect x="294" y="295.8" width="84" height="25" rx="5" fill="#FAF7F2" stroke="#A24C30" stroke-width="1.3"/>
+    <text x="336" y="312.3" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#1A3A2A">Garzón</text>
+  </a>
+
+  <!-- PITALITO -->
+  <a href="autores/yorly-calderon.html" class="map-hotspot" aria-label="Pitalito: consultar publicaciones de Yorly Darley Calderón Torres">
+    <circle cx="165.5" cy="367.1" r="12" fill="#A24C30" fill-opacity="0.28"/>
+    <circle cx="165.5" cy="367.1" r="6.2" fill="#A24C30" stroke="#FAF7F2" stroke-width="2"/>
+    <line x1="172.5" y1="368.1" x2="252" y2="369" stroke="#A24C30" stroke-width="1.3"/>
+    <rect x="252" y="356" width="88" height="25" rx="5" fill="#FAF7F2" stroke="#A24C30" stroke-width="1.3"/>
+    <text x="296" y="372.5" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#1A3A2A">Pitalito</text>
+  </a>
+
+  <!-- BRUSELAS -->
+  <a href="publicaciones/yorly-calderon/fase-3-reportaje.html" class="map-hotspot" aria-label="Bruselas: abrir reportaje sobre vías rurales de Yorly Darley Calderón Torres">
+    <circle cx="144.5" cy="380.2" r="11" fill="#E8B979" fill-opacity="0.34"/>
+    <circle cx="144.5" cy="380.2" r="5.6" fill="#C58B3B" stroke="#FAF7F2" stroke-width="2"/>
+    <line x1="138.5" y1="384.2" x2="106" y2="412" stroke="#B6833E" stroke-width="1.3"/>
+    <rect x="16" y="400" width="90" height="25" rx="5" fill="#FAF7F2" stroke="#B6833E" stroke-width="1.3"/>
+    <text x="61" y="416.5" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#1A3A2A">Bruselas</text>
+  </a>
+
+  <!-- PANEL EDITORIAL DERECHO -->
+  <g transform="translate(464, 24)">
+    <rect x="0" y="0" width="234" height="402" rx="10" fill="#FAF7F2" fill-opacity="0.96" stroke="#DFD4C2" stroke-width="1.1"/>
+    <line x1="18" y1="24" x2="36" y2="24" stroke="#A24C30" stroke-width="2"/>
+    <text x="42" y="27.5" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="9.2" font-weight="700" letter-spacing="1.4" fill="#A24C30">MAPA DE COBERTURA</text>
+    <text x="18" y="55" font-family="'Newsreader', Georgia, serif" font-size="20.5" font-weight="700" fill="#11271C">Departamento</text>
+    <text x="18" y="77" font-family="'Newsreader', Georgia, serif" font-size="20.5" font-weight="700" fill="#11271C">del Huila</text>
+    <text x="18" y="96" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10.2" fill="#5A625D">Territorios investigados · UNAD</text>
+    <line x1="18" y1="112" x2="216" y2="112" stroke="#E4DACA" stroke-width="1"/>
+
+    <a href="autores/lorena-cristancho.html" class="map-legend-link">
+      <rect x="14" y="124" width="206" height="72" rx="7" fill="#F1EAE0" stroke="#E4DACA" stroke-width="1"/>
+      <circle cx="30" cy="145" r="5" fill="#A24C30"/>
+      <text x="42" y="149" font-family="'Newsreader', Georgia, serif" font-size="14" font-weight="700" fill="#11271C">Garzón</text>
+      <text x="42" y="165" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="9.6" font-weight="600" fill="#434A46">Centro del Huila</text>
+      <text x="42" y="180" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="9.3" fill="#656D68">Señalización y movilidad · L. Cristancho</text>
+    </a>
+
+    <a href="autores/yorly-calderon.html" class="map-legend-link">
+      <rect x="14" y="206" width="206" height="72" rx="7" fill="#F1EAE0" stroke="#E4DACA" stroke-width="1"/>
+      <circle cx="30" cy="227" r="5" fill="#A24C30"/>
+      <text x="42" y="231" font-family="'Newsreader', Georgia, serif" font-size="14" font-weight="700" fill="#11271C">Pitalito</text>
+      <text x="42" y="247" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="9.6" font-weight="600" fill="#434A46">Sur del Huila · Vereda Bombonal</text>
+      <text x="42" y="262" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="9.3" fill="#656D68">Ética, noticia y café · Y. Calderón</text>
+    </a>
+
+    <a href="publicaciones/yorly-calderon/fase-3-reportaje.html" class="map-legend-link">
+      <rect x="14" y="288" width="206" height="72" rx="7" fill="#F1EAE0" stroke="#E4DACA" stroke-width="1"/>
+      <circle cx="30" cy="309" r="5" fill="#C58B3B"/>
+      <text x="42" y="313" font-family="'Newsreader', Georgia, serif" font-size="14" font-weight="700" fill="#11271C">Bruselas</text>
+      <text x="42" y="329" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="9.6" font-weight="600" fill="#434A46">Corregimiento cafetero (Pitalito)</text>
+      <text x="42" y="344" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="9.3" fill="#656D68">Vías rurales y sondeo · Y. Calderón</text>
+    </a>
+
+    <text x="117" y="385" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="8.8" fill="#7B827D">Haz clic en un territorio para explorar</text>
+  </g>
+</svg>

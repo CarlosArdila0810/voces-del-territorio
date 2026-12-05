@@ -86,6 +86,31 @@
   object-fit: cover;
 }
 
+.huila-map-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.huila-map-svg .map-hotspot,
+.huila-map-svg .map-legend-link {
+  cursor: pointer;
+}
+
+.huila-map-svg .map-hotspot rect,
+.huila-map-svg .map-legend-link rect {
+  transition: fill 180ms ease, stroke 180ms ease;
+}
+
+.huila-map-svg .map-hotspot:hover rect {
+  fill: #F7EAE4;
+}
+
+.huila-map-svg .map-legend-link:hover rect {
+  fill: #E8EFEA;
+  stroke: #1A3A2A;
+}
+
 .hero__caption {
   padding: 0.75rem 1rem;
   font-size: var(--text-xs);
