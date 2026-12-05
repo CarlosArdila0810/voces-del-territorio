@@ -210,10 +210,64 @@
     renderFiltered();
   }
 
+  function initParticipationForm() {
+    const form = document.getElementById('reader-participation-form');
+    const statusEl = document.getElementById('reader-form-status');
+    const submitBtn = document.getElementById('reader-submit-btn');
+    if (!form || !statusEl || !submitBtn) return;
+
+    const showStatus = function (type, message) {
+      statusEl.className = 'form-status is-visible form-status--' + type;
+      statusEl.textContent = message;
+    };
+
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+
+      const originalLabel = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Enviando aporte...';
+      statusEl.className = 'form-status';
+
+      const endpoint = form.action.replace('https://formsubmit.co/', 'https://formsubmit.co/ajax/');
+      const formData = new FormData(form);
+
+      fetch(endpoint, {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: formData
+      })
+        .then(function (res) {
+          return res.json().catch(function () { return {}; }).then(function (data) {
+            return { ok: res.ok, data: data };
+          });
+        })
+        .then(function (result) {
+          const msg = String((result.data && result.data.message) || '');
+          if (result.ok && (result.data.success === 'true' || result.data.success === true)) {
+            showStatus('success', '¡Gracias por participar! Tu aporte fue enviado correctamente a la redacción de Voces del Territorio.');
+            form.reset();
+          } else if (msg.toLowerCase().indexOf('activat') !== -1) {
+            showStatus('info', 'Se ha enviado el correo de activación inicial a la redacción. Una vez confirmado el enlace en el correo, los mensajes llegarán automáticamente.');
+          } else {
+            showStatus('error', 'No se pudo completar el envío en este momento. Verifica tu conexión e inténtalo nuevamente.');
+          }
+        })
+        .catch(function () {
+          showStatus('error', 'Error de conexión al enviar el mensaje. Inténtalo nuevamente en unos segundos.');
+        })
+        .finally(function () {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalLabel;
+        });
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     VP.shell.init();
     renderAuthorsDirectory();
     renderFeaturedPublications();
     initArchiveSearchAndFilters();
+    initParticipationForm();
   });
 })(window);

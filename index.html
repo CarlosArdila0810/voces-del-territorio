@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/components.css?v=5">
+  <link rel="stylesheet" href="css/components.css?v=6">
 </head>
 <body data-base-path="." data-nav-active="inicio">
   <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
@@ -301,13 +301,73 @@
           </article>
         </div>
 
-        <div style="margin-top: var(--space-6);">
+        <div id="participacion-lectora" style="margin-top: var(--space-6);">
           <div class="participation-box">
-            <span class="kicker">Participación lectora · Módulo preparado</span>
-            <h3 style="margin:0;color:var(--color-forest-deep);">Espacio habilitado para futura integración de participación ciudadana</h3>
-            <p style="font-size:var(--text-sm);color:var(--color-ink-secondary);margin:0;">
-              En coherencia con las buenas prácticas editoriales y tecnológicas, este portal estático no incluye comentarios simulados ni formularios que no almacenen datos realmente. Cuando el grupo colaborativo defina un canal institucional real (por ejemplo, un formulario de Google Forms institucional o correo académico de redacción), podrá enlazarse directamente en este módulo sin modificar la arquitectura del sitio.
-            </p>
+            <div>
+              <span class="kicker">Participación lectora · Buzón editorial</span>
+              <h3 style="margin:0.35rem 0 0.45rem;color:var(--color-forest-deep);">Comparte tus comentarios o aportes sobre las publicaciones</h3>
+              <p style="font-size:var(--text-sm);color:var(--color-ink-secondary);margin:0;">
+                ¿Tienes observaciones, preguntas o aportes sobre alguna investigación del portal? Envía tu mensaje directamente al correo editorial del equipo de redacción.
+              </p>
+            </div>
+
+            <form
+              id="reader-participation-form"
+              class="participation-form"
+              action="https://formsubmit.co/yorlytorres0503@gmail.com"
+              method="POST"
+            >
+              <input type="hidden" name="_subject" value="Nuevo aporte lector — Voces del Territorio (UNAD)">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+              <div class="form-row form-row--two">
+                <div class="form-group">
+                  <label class="form-label" for="reader-name">Nombre completo *</label>
+                  <input class="form-control" id="reader-name" name="Nombre" type="text" required maxlength="120" placeholder="Tu nombre">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="reader-email">Correo electrónico (opcional)</label>
+                  <input class="form-control" id="reader-email" name="Correo" type="email" maxlength="140" placeholder="ejemplo@correo.com">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="reader-topic">Publicación o tema de referencia</label>
+                <select class="form-control" id="reader-topic" name="Publicacion">
+                  <option value="Comentario general sobre el portal">Comentario general sobre el portal</option>
+                  <optgroup label="Yorly Darley Calderón Torres">
+                    <option value="Yorly · Fase 1: Ética y posverdad (Caso Pitalito)">Fase 1 · Ética y posverdad (Caso Pitalito)</option>
+                    <option value="Yorly · Fase 2: Noticia (Violencia contra la mujer en Pitalito)">Fase 2 · Noticia (Violencia contra la mujer en Pitalito)</option>
+                    <option value="Yorly · Fase 3: Reportaje (Vías rurales en Bruselas)">Fase 3 · Reportaje (Vías rurales en Bruselas)</option>
+                    <option value="Yorly · Fase 4: Crónica (Caficultores del sur del Huila)">Fase 4 · Crónica (La cosecha tiene muchas manos)</option>
+                    <option value="Yorly · Fase 5: Editorial (La paradoja del grano de oro)">Fase 5 · Editorial (La paradoja del grano de oro)</option>
+                  </optgroup>
+                  <optgroup label="Lorena Giomara Cristancho Sánchez">
+                    <option value="Lorena · Fase 1: Ética y Festival del Bambuco 2026">Fase 1 · Ética y Festival del Bambuco 2026</option>
+                    <option value="Lorena · Fase 2: Noticia (Señalización vial en Garzón)">Fase 2 · Noticia (Señalización vial en Garzón)</option>
+                    <option value="Lorena · Fase 3: Reportaje (Garzón se mueve)">Fase 3 · Reportaje (Garzón se mueve)</option>
+                    <option value="Lorena · Fase 4: Crónica (Movilidad centro de Garzón)">Fase 4 · Crónica (Movilidad centro de Garzón)</option>
+                    <option value="Lorena · Fase 5: Editorial (Seguridad vial en Garzón)">Fase 5 · Editorial (Seguridad vial en Garzón)</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="reader-message">Comentario o aporte *</label>
+                <textarea class="form-control" id="reader-message" name="Mensaje" required maxlength="1200" placeholder="Escribe aquí tu opinión, pregunta o aporte ciudadano..."></textarea>
+              </div>
+
+              <div id="reader-form-status" class="form-status" role="status" aria-live="polite"></div>
+
+              <div class="form-actions">
+                <p class="form-note">
+                  Los mensajes se transmiten directamente al correo editorial del curso académico. No se publican datos personales de los remitentes.
+                </p>
+                <button type="submit" class="btn btn--primary" id="reader-submit-btn">Enviar aporte a la redacción</button>
+              </div>
+            </form>
           </div>
         </div>
       </div>
@@ -319,6 +379,6 @@
   <script src="js/data/portal-data.js?v=4"></script>
   <script src="js/utils/helpers.js?v=4"></script>
   <script src="js/components/shell.js?v=4"></script>
-  <script src="js/pages/home.js?v=4"></script>
+  <script src="js/pages/home.js?v=6"></script>
 </body>
 </html>
