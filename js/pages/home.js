@@ -19,11 +19,15 @@
       return '<span class="badge badge--forest">' + H.escapeHtml(m.label) + '</span>';
     }).join('');
 
+    const imgStyle = pub.coverPosition
+      ? ' style="object-position:' + H.escapeHtml(pub.coverPosition) + ';"'
+      : '';
+
     return (
       '<article class="pub-card">' +
         '<div class="pub-card__media">' +
           '<a href="' + H.resolveUrl(pub.url) + '" aria-label="Abrir ' + H.escapeHtml(pub.title) + '">' +
-            '<img class="pub-card__img" src="' + H.resolveUrl(pub.coverImage) + '" alt="' + H.escapeHtml(pub.coverAlt) + '" loading="lazy" width="640" height="360">' +
+            '<img class="pub-card__img" src="' + H.resolveUrl(pub.coverImage) + '" alt="' + H.escapeHtml(pub.coverAlt) + '"' + imgStyle + ' loading="lazy" width="640" height="360">' +
           '</a>' +
           '<span class="pub-card__phase-tag">' + H.escapeHtml(pub.phaseLabel + ' · ' + pub.genre) + '</span>' +
         '</div>' +
@@ -92,14 +96,7 @@
       );
     }).join('');
 
-    const scalableSlot =
-      '<aside class="author-card author-card--slot" style="grid-column:1 / -1;" aria-label="Arquitectura preparada para nuevos integrantes">' +
-        '<span class="kicker">Directorio escalable</span>' +
-        '<h3 class="author-card__name" style="margin-top:0.4rem;">Arquitectura preparada para incorporar más integrantes del grupo</h3>' +
-        '<p class="author-card__bio">Cuando otros compañeros entreguen y aprueben sus producciones, sus perfiles y cinco fases se integran desde <code>js/data/portal-data.js</code> sin reconstruir el portal.</p>' +
-      '</aside>';
-
-    mount.innerHTML = cards + scalableSlot;
+    mount.innerHTML = cards;
   }
 
   function renderFeaturedPublications() {

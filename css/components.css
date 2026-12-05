@@ -716,6 +716,13 @@
   object-fit: cover;
 }
 
+.article-figure img.article-figure__img--contain {
+  aspect-ratio: auto;
+  max-height: 560px;
+  object-fit: contain;
+  background-color: #161C19;
+}
+
 .article-figure figcaption {
   padding: 0.75rem 1rem;
   font-size: var(--text-xs);
